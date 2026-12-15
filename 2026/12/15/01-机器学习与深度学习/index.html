@@ -1,13 +1,13 @@
-<!DOCTYPE html><html lang="zh-CN" data-theme="light"><head><meta charset="UTF-8"><meta http-equiv="X-UA-Compatible" content="IE=edge"><meta name="viewport" content="width=device-width, initial-scale=1.0,viewport-fit=cover"><meta name="referrer" content="no-referrer"><title>01-机器学习与深度学习 | 宫野琦的小站</title><meta name="author" content="宫野琦"><meta name="copyright" content="宫野琦"><meta name="format-detection" content="telephone=no"><meta name="theme-color" content="#ffffff"><meta name="description" content="从零开始，目的是搞懂两个大问题：机器是怎么&quot;学会&quot;做事的？ 以及 它是怎么越学越聪明的？">
+<!DOCTYPE html><html lang="zh-CN" data-theme="light"><head><meta charset="UTF-8"><meta http-equiv="X-UA-Compatible" content="IE=edge"><meta name="viewport" content="width=device-width, initial-scale=1.0,viewport-fit=cover"><meta name="referrer" content="no-referrer"><title>01-机器学习与深度学习：机器是怎么从数据里学会规律的 | 宫野琦的小站</title><meta name="author" content="宫野琦"><meta name="copyright" content="宫野琦"><meta name="format-detection" content="telephone=no"><meta name="theme-color" content="#ffffff"><meta name="description" content="从零开始，目的是搞懂两个大问题：机器是怎么&quot;学会&quot;做事的？ 以及 它是怎么越学越聪明的？">
 <meta property="og:type" content="article">
-<meta property="og:title" content="01-机器学习与深度学习">
+<meta property="og:title" content="01-机器学习与深度学习：机器是怎么从数据里学会规律的">
 <meta property="og:url" content="https://gongyeqi.top/2026/12/15/01-%E6%9C%BA%E5%99%A8%E5%AD%A6%E4%B9%A0%E4%B8%8E%E6%B7%B1%E5%BA%A6%E5%AD%A6%E4%B9%A0/index.html">
 <meta property="og:site_name" content="宫野琦的小站">
 <meta property="og:description" content="从零开始，目的是搞懂两个大问题：机器是怎么&quot;学会&quot;做事的？ 以及 它是怎么越学越聪明的？">
 <meta property="og:locale" content="zh_CN">
 <meta property="og:image" content="https://gitee.com/gyqjava/picture/raw/master/blog/neko01.png">
 <meta property="article:published_time" content="2026-12-15T09:13:00.000Z">
-<meta property="article:modified_time" content="2026-12-15T09:35:42.815Z">
+<meta property="article:modified_time" content="2026-12-15T15:24:48.214Z">
 <meta property="article:author" content="宫野琦">
 <meta property="article:tag" content="机器学习">
 <meta property="article:tag" content="深度学习">
@@ -15,11 +15,11 @@
 <meta name="twitter:image" content="https://gitee.com/gyqjava/picture/raw/master/blog/neko01.png"><script type="application/ld+json">{
   "@context": "https://schema.org",
   "@type": "BlogPosting",
-  "headline": "01-机器学习与深度学习",
+  "headline": "01-机器学习与深度学习：机器是怎么从数据里学会规律的",
   "url": "https://gongyeqi.top/2026/12/15/01-%E6%9C%BA%E5%99%A8%E5%AD%A6%E4%B9%A0%E4%B8%8E%E6%B7%B1%E5%BA%A6%E5%AD%A6%E4%B9%A0/",
   "image": "https://gitee.com/gyqjava/picture/raw/master/blog/neko01.png",
   "datePublished": "2026-12-15T09:13:00.000Z",
-  "dateModified": "2026-12-15T09:35:42.815Z",
+  "dateModified": "2026-12-15T15:24:48.214Z",
   "author": [
     {
       "@type": "Person",
@@ -156,7 +156,7 @@
   },
   autoDarkmode: false
 }</script><script id="config-diff">var GLOBAL_CONFIG_SITE = {
-  title: '01-机器学习与深度学习',
+  title: '01-机器学习与深度学习：机器是怎么从数据里学会规律的',
   isHighlightShrink: false,
   isToc: true,
   pageType: 'post'
@@ -164,19 +164,63 @@
   const arr = ["background-image: url(https://gitee.com/gyqjava/picture/raw/master/blog/20260806152556975.jfif);","background-image: url(https://gitee.com/gyqjava/picture/raw/master/blog/20260806152551268.jfif);","background-image: url(https://gitee.com/gyqjava/picture/raw/master/blog/20260806152546223.jfif);","background-image: url(https://gitee.com/gyqjava/picture/raw/master/blog/20260806152539457.jpg);"]
   document.getElementById('web_bg').style = arr[Math.floor(Math.random() * arr.length)]
 })()
-</script><div id="sidebar"><div id="menu-mask"></div><div id="sidebar-menus"><div class="avatar-img text-center"><img src="https://gitee.com/gyqjava/picture/raw/master/blog/neko01.png" onerror="this.onerror=null;this.src='/img/friend_404.gif'" alt="avatar"/></div><div class="site-data text-center"><a href="/archives/"><div class="headline">文章</div><div class="length-num">8</div></a><a href="/tags/"><div class="headline">标签</div><div class="length-num">16</div></a><a href="/categories/"><div class="headline">分类</div><div class="length-num">5</div></a></div><div class="menus_items"><div class="menus_item"><a class="site-page" href="/"><i class="fa-fw fas fa-home"></i><span> 主页</span></a></div><div class="menus_item"><span class="site-page group"><i class="fa-fw fa fa-graduation-cap"></i><span> 博文</span><i class="fas fa-chevron-down"></i></span><ul class="menus_item_child"><li><a class="site-page child" href="/categories/"><i class="fa-fw fa fa-archive"></i><span> 分类</span></a></li><li><a class="site-page child" href="/tags/"><i class="fa-fw fa fa-tags"></i><span> 标签</span></a></li><li><a class="site-page child" href="/archives/"><i class="fa-fw fa fa-folder-open"></i><span> 归档</span></a></li></ul></div><div class="menus_item"><span class="site-page group"><i class="fa-fw fas fa-list"></i><span> 生活</span><i class="fas fa-chevron-down"></i></span><ul class="menus_item_child"><li><a class="site-page child" href="/shuoshuo/"><i class="fa-fw fas fa-feather-alt"></i><span> 说说</span></a></li><li><a class="site-page child" href="/photos/"><i class="fa-fw fa fa-camera-retro"></i><span> 相册</span></a></li><li><a class="site-page child" href="/music/"><i class="fa-fw fa fa-music"></i><span> 音乐</span></a></li></ul></div><div class="menus_item"><span class="site-page group"><i class="fa-fw fas fa-video"></i><span> 影视</span><i class="fas fa-chevron-down"></i></span><ul class="menus_item_child"><li><a class="site-page child" href="/bangumis/"><i class="fa-fw fas fa-compass"></i><span> 追番</span></a></li><li><a class="site-page child" href="/cinemas/"><i class="fa-fw fas fa-film"></i><span> 追剧</span></a></li></ul></div><div class="menus_item"><a class="site-page" href="/links/"><i class="fa-fw fa fa-link"></i><span> 友链</span></a></div><div class="menus_item"><a class="site-page" href="/comment/"><i class="fa-fw fa fa-paper-plane"></i><span> 留言板</span></a></div><div class="menus_item"><a class="site-page" href="/about/"><i class="fa-fw fas fa-heart"></i><span> 关于我</span></a></div></div></div></div><div class="post" id="body-wrap"><header class="not-top-img" id="page-header"><nav id="nav"><span id="blog-info"><a class="nav-site-title" href="/"><span class="site-name">宫野琦的小站</span></a><a class="nav-page-title" href="/"><span class="site-name">01-机器学习与深度学习</span><span class="site-name"><i class="fa-solid fa-circle-arrow-left"></i><span>  返回首页</span></span></a></span><div id="menus"><div id="search-button"><span class="site-page social-icon search"><i class="fas fa-search fa-fw"></i><span> 搜索</span></span></div><div class="menus_items"><div class="menus_item"><a class="site-page" href="/"><i class="fa-fw fas fa-home"></i><span> 主页</span></a></div><div class="menus_item"><span class="site-page group"><i class="fa-fw fa fa-graduation-cap"></i><span> 博文</span><i class="fas fa-chevron-down"></i></span><ul class="menus_item_child"><li><a class="site-page child" href="/categories/"><i class="fa-fw fa fa-archive"></i><span> 分类</span></a></li><li><a class="site-page child" href="/tags/"><i class="fa-fw fa fa-tags"></i><span> 标签</span></a></li><li><a class="site-page child" href="/archives/"><i class="fa-fw fa fa-folder-open"></i><span> 归档</span></a></li></ul></div><div class="menus_item"><span class="site-page group"><i class="fa-fw fas fa-list"></i><span> 生活</span><i class="fas fa-chevron-down"></i></span><ul class="menus_item_child"><li><a class="site-page child" href="/shuoshuo/"><i class="fa-fw fas fa-feather-alt"></i><span> 说说</span></a></li><li><a class="site-page child" href="/photos/"><i class="fa-fw fa fa-camera-retro"></i><span> 相册</span></a></li><li><a class="site-page child" href="/music/"><i class="fa-fw fa fa-music"></i><span> 音乐</span></a></li></ul></div><div class="menus_item"><span class="site-page group"><i class="fa-fw fas fa-video"></i><span> 影视</span><i class="fas fa-chevron-down"></i></span><ul class="menus_item_child"><li><a class="site-page child" href="/bangumis/"><i class="fa-fw fas fa-compass"></i><span> 追番</span></a></li><li><a class="site-page child" href="/cinemas/"><i class="fa-fw fas fa-film"></i><span> 追剧</span></a></li></ul></div><div class="menus_item"><a class="site-page" href="/links/"><i class="fa-fw fa fa-link"></i><span> 友链</span></a></div><div class="menus_item"><a class="site-page" href="/comment/"><i class="fa-fw fa fa-paper-plane"></i><span> 留言板</span></a></div><div class="menus_item"><a class="site-page" href="/about/"><i class="fa-fw fas fa-heart"></i><span> 关于我</span></a></div></div><div id="toggle-menu"><span class="site-page"><i class="fas fa-bars fa-fw"></i></span></div></div></nav></header><main class="layout" id="content-inner"><div id="post"><div id="post-info"><h1 class="post-title">01-机器学习与深度学习</h1><div id="post-meta"><div class="meta-firstline"><span class="post-meta-date"><i class="far fa-calendar-alt fa-fw post-meta-icon"></i><span class="post-meta-label">发表于</span><time class="post-meta-date-created" datetime="2026-12-15T09:13:00.000Z" title="发表于 2026-12-15 17:13:00">2026-12-15</time><span class="post-meta-separator">|</span><i class="fas fa-history fa-fw post-meta-icon"></i><span class="post-meta-label">更新于</span><time class="post-meta-date-updated" datetime="2026-12-15T09:35:42.815Z" title="更新于 2026-12-15 17:35:42">2026-12-15</time></span><span class="post-meta-categories"><span class="post-meta-separator">|</span><i class="fas fa-inbox fa-fw post-meta-icon"></i><a class="post-meta-categories" href="/categories/Java%E7%A8%8B%E5%BA%8F%E5%91%98%E7%9A%84Agent%E8%BD%AC%E5%9E%8B%E4%B9%8B%E8%B7%AF/">Java程序员的Agent转型之路</a></span></div><div class="meta-secondline"><span class="post-meta-separator">|</span><span class="post-meta-wordcount"><i class="far fa-file-word fa-fw post-meta-icon"></i><span class="post-meta-label">总字数:</span><span class="word-count">865</span><span class="post-meta-separator">|</span><i class="far fa-clock fa-fw post-meta-icon"></i><span class="post-meta-label">阅读时长:</span><span>2分钟</span></span><span class="post-meta-separator">|</span><span class="post-meta-pv-cv" id="" data-flag-title=""><i class="far fa-eye fa-fw post-meta-icon"></i><span class="post-meta-label">浏览量:</span><span id="busuanzi_value_page_pv"><i class="fa-solid fa-spinner fa-spin"></i></span></span></div></div></div><article class="container post-content" id="article-container"><h1 id="机器学习与深度学习"><a href="#机器学习与深度学习" class="headerlink" title="机器学习与深度学习"></a>机器学习与深度学习</h1><h2 id="机器学习：让机器自己找规律"><a href="#机器学习：让机器自己找规律" class="headerlink" title="机器学习：让机器自己找规律"></a>机器学习：让机器自己找规律</h2><h3 id="2-1-什么是机器学习"><a href="#2-1-什么是机器学习" class="headerlink" title="2.1 什么是机器学习"></a>2.1 什么是机器学习</h3><p>想象你是一个外卖平台的运营人员。每天有上万个订单，你想预测：今天中午哪个区域的订单量最大？ 你可以看过去 30 天的数据：天气、星期几、附近有没有促销活动，然后找出规律。</p>
+</script><div id="sidebar"><div id="menu-mask"></div><div id="sidebar-menus"><div class="avatar-img text-center"><img src="https://gitee.com/gyqjava/picture/raw/master/blog/neko01.png" onerror="this.onerror=null;this.src='/img/friend_404.gif'" alt="avatar"/></div><div class="site-data text-center"><a href="/archives/"><div class="headline">文章</div><div class="length-num">8</div></a><a href="/tags/"><div class="headline">标签</div><div class="length-num">16</div></a><a href="/categories/"><div class="headline">分类</div><div class="length-num">5</div></a></div><div class="menus_items"><div class="menus_item"><a class="site-page" href="/"><i class="fa-fw fas fa-home"></i><span> 主页</span></a></div><div class="menus_item"><span class="site-page group"><i class="fa-fw fa fa-graduation-cap"></i><span> 博文</span><i class="fas fa-chevron-down"></i></span><ul class="menus_item_child"><li><a class="site-page child" href="/categories/"><i class="fa-fw fa fa-archive"></i><span> 分类</span></a></li><li><a class="site-page child" href="/tags/"><i class="fa-fw fa fa-tags"></i><span> 标签</span></a></li><li><a class="site-page child" href="/archives/"><i class="fa-fw fa fa-folder-open"></i><span> 归档</span></a></li></ul></div><div class="menus_item"><span class="site-page group"><i class="fa-fw fas fa-list"></i><span> 生活</span><i class="fas fa-chevron-down"></i></span><ul class="menus_item_child"><li><a class="site-page child" href="/shuoshuo/"><i class="fa-fw fas fa-feather-alt"></i><span> 说说</span></a></li><li><a class="site-page child" href="/photos/"><i class="fa-fw fa fa-camera-retro"></i><span> 相册</span></a></li><li><a class="site-page child" href="/music/"><i class="fa-fw fa fa-music"></i><span> 音乐</span></a></li></ul></div><div class="menus_item"><span class="site-page group"><i class="fa-fw fas fa-video"></i><span> 影视</span><i class="fas fa-chevron-down"></i></span><ul class="menus_item_child"><li><a class="site-page child" href="/bangumis/"><i class="fa-fw fas fa-compass"></i><span> 追番</span></a></li><li><a class="site-page child" href="/cinemas/"><i class="fa-fw fas fa-film"></i><span> 追剧</span></a></li></ul></div><div class="menus_item"><a class="site-page" href="/links/"><i class="fa-fw fa fa-link"></i><span> 友链</span></a></div><div class="menus_item"><a class="site-page" href="/comment/"><i class="fa-fw fa fa-paper-plane"></i><span> 留言板</span></a></div><div class="menus_item"><a class="site-page" href="/about/"><i class="fa-fw fas fa-heart"></i><span> 关于我</span></a></div></div></div></div><div class="post" id="body-wrap"><header class="not-top-img" id="page-header"><nav id="nav"><span id="blog-info"><a class="nav-site-title" href="/"><span class="site-name">宫野琦的小站</span></a><a class="nav-page-title" href="/"><span class="site-name">01-机器学习与深度学习：机器是怎么从数据里学会规律的</span><span class="site-name"><i class="fa-solid fa-circle-arrow-left"></i><span>  返回首页</span></span></a></span><div id="menus"><div id="search-button"><span class="site-page social-icon search"><i class="fas fa-search fa-fw"></i><span> 搜索</span></span></div><div class="menus_items"><div class="menus_item"><a class="site-page" href="/"><i class="fa-fw fas fa-home"></i><span> 主页</span></a></div><div class="menus_item"><span class="site-page group"><i class="fa-fw fa fa-graduation-cap"></i><span> 博文</span><i class="fas fa-chevron-down"></i></span><ul class="menus_item_child"><li><a class="site-page child" href="/categories/"><i class="fa-fw fa fa-archive"></i><span> 分类</span></a></li><li><a class="site-page child" href="/tags/"><i class="fa-fw fa fa-tags"></i><span> 标签</span></a></li><li><a class="site-page child" href="/archives/"><i class="fa-fw fa fa-folder-open"></i><span> 归档</span></a></li></ul></div><div class="menus_item"><span class="site-page group"><i class="fa-fw fas fa-list"></i><span> 生活</span><i class="fas fa-chevron-down"></i></span><ul class="menus_item_child"><li><a class="site-page child" href="/shuoshuo/"><i class="fa-fw fas fa-feather-alt"></i><span> 说说</span></a></li><li><a class="site-page child" href="/photos/"><i class="fa-fw fa fa-camera-retro"></i><span> 相册</span></a></li><li><a class="site-page child" href="/music/"><i class="fa-fw fa fa-music"></i><span> 音乐</span></a></li></ul></div><div class="menus_item"><span class="site-page group"><i class="fa-fw fas fa-video"></i><span> 影视</span><i class="fas fa-chevron-down"></i></span><ul class="menus_item_child"><li><a class="site-page child" href="/bangumis/"><i class="fa-fw fas fa-compass"></i><span> 追番</span></a></li><li><a class="site-page child" href="/cinemas/"><i class="fa-fw fas fa-film"></i><span> 追剧</span></a></li></ul></div><div class="menus_item"><a class="site-page" href="/links/"><i class="fa-fw fa fa-link"></i><span> 友链</span></a></div><div class="menus_item"><a class="site-page" href="/comment/"><i class="fa-fw fa fa-paper-plane"></i><span> 留言板</span></a></div><div class="menus_item"><a class="site-page" href="/about/"><i class="fa-fw fas fa-heart"></i><span> 关于我</span></a></div></div><div id="toggle-menu"><span class="site-page"><i class="fas fa-bars fa-fw"></i></span></div></div></nav></header><main class="layout" id="content-inner"><div id="post"><div id="post-info"><h1 class="post-title">01-机器学习与深度学习：机器是怎么从数据里学会规律的</h1><div id="post-meta"><div class="meta-firstline"><span class="post-meta-date"><i class="far fa-calendar-alt fa-fw post-meta-icon"></i><span class="post-meta-label">发表于</span><time class="post-meta-date-created" datetime="2026-12-15T09:13:00.000Z" title="发表于 2026-12-15 17:13:00">2026-12-15</time><span class="post-meta-separator">|</span><i class="fas fa-history fa-fw post-meta-icon"></i><span class="post-meta-label">更新于</span><time class="post-meta-date-updated" datetime="2026-12-15T15:24:48.214Z" title="更新于 2026-12-15 23:24:48">2026-12-15</time></span><span class="post-meta-categories"><span class="post-meta-separator">|</span><i class="fas fa-inbox fa-fw post-meta-icon"></i><a class="post-meta-categories" href="/categories/Java%E7%A8%8B%E5%BA%8F%E5%91%98%E7%9A%84Agent%E8%BD%AC%E5%9E%8B%E4%B9%8B%E8%B7%AF/">Java程序员的Agent转型之路</a></span></div><div class="meta-secondline"><span class="post-meta-separator">|</span><span class="post-meta-wordcount"><i class="far fa-file-word fa-fw post-meta-icon"></i><span class="post-meta-label">总字数:</span><span class="word-count">11.7k</span><span class="post-meta-separator">|</span><i class="far fa-clock fa-fw post-meta-icon"></i><span class="post-meta-label">阅读时长:</span><span>34分钟</span></span><span class="post-meta-separator">|</span><span class="post-meta-pv-cv" id="" data-flag-title=""><i class="far fa-eye fa-fw post-meta-icon"></i><span class="post-meta-label">浏览量:</span><span id="busuanzi_value_page_pv"><i class="fa-solid fa-spinner fa-spin"></i></span></span></div></div></div><article class="container post-content" id="article-container"><p>这一章从零开始，目的是搞懂两个大问题：机器是怎么”学会”做事的？ 以及 它是怎么越学越聪明的？</p>
+<h1 id="一、人工智能简史：从”听指令”到”自己学”"><a href="#一、人工智能简史：从”听指令”到”自己学”" class="headerlink" title="一、人工智能简史：从”听指令”到”自己学”"></a>一、人工智能简史：从”听指令”到”自己学”</h1><p>假设你刚买了一个新手机，你告诉它”早上七点叫我起床”，它照做了。这算智能吗？严格来说不算，它只是执行了你的指令，跟你设一个闹钟没区别。</p>
+<p>但如果手机发现你连续一周都在 6:50 自己醒了，于是悄悄把闹钟提前到 6:50，这就有点”智能”的味道了，它从你的行为数据中学到了规律，然后自己做出了调整。</p>
+<p>这就是人工智能（Artificial Intelligence，简称 AI）的核心追求：让机器像人一样，能从经验中学习，能对新情况做出合理的判断。</p>
+<h2 id="1-1-AI-的四个阶段"><a href="#1-1-AI-的四个阶段" class="headerlink" title="1.1 AI 的四个阶段"></a>1.1 AI 的四个阶段</h2><p>AI 从诞生到今天，大约走了四步：</p>
+<table>
+<thead>
+<tr>
+<th>阶段</th>
+<th>时间段</th>
+<th>核心特征</th>
+<th>打个比方</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>萌芽期</td>
+<td>1950s—1980s</td>
+<td>计算机太弱，只能做简单的逻辑推理</td>
+<td>小学生刚学会加减法</td>
+</tr>
+<tr>
+<td>机器学习时代</td>
+<td>1980s—2010s</td>
+<td>有了互联网和数据，机器开始从数据中找规律</td>
+<td>中学生开始刷题、总结错题本</td>
+</tr>
+<tr>
+<td>深度学习时代</td>
+<td>2010s—2020s</td>
+<td>GPU 算力爆发，神经网络变深，图像识别突飞猛进</td>
+<td>学霸开始融会贯通，举一反三</td>
+</tr>
+<tr>
+<td>大模型时代</td>
+<td>2020s 至今</td>
+<td>超大规模模型出现，能对话、能推理、能创作</td>
+<td>全科状元，还能跟你聊天答疑</td>
+</tr>
+</tbody></table>
+<p>前两个阶段持续时间最长，因为两个东西不够用：算力（计算机不够快）和数据（互联网还没普及，数据太少）。就好比你想成为厨神，但既没有锅也没有食材，再有天赋也做不出菜来。</p>
+<h2 id="1-2-两个”门派”的争论"><a href="#1-2-两个”门派”的争论" class="headerlink" title="1.2 两个”门派”的争论"></a>1.2 两个”门派”的争论</h2><p>在 AI 的发展历程中，一直有两个思路在较劲：</p>
+<p>●连接主义：认为智能来源于大量简单单元的连接，就像人脑有大约 860 亿个神经元，每个神经元都不聪明，但连在一起就能产生思维。今天的神经网络和深度学习就属于这一派。</p>
+<p>●符号主义：认为智能来源于逻辑推理，就像数学考试，真正的高手不靠刷题，靠的是理解公理和定理，然后推导出答案。早期的专家系统就属于这一派。</p>
+<p>这两派互有胜负。1960 年代符号主义占上风，连接主义一度被压制，1986 年反向传播让它回来过一次，直到 2010 年代深度学习在图像、语音等任务上大获成功，才真正成为主流。这场争论到今天也没有完全结束，现在最前沿的推理大模型，就是在尝试把两者结合：既有神经网络的学习能力，又有逻辑推理的严谨性。</p>
+<p>记住这个就够了：AI 发展了 70 年，前半段受限于算力和数据，后半段这两样东西够了，再加上算法不断改进，才开始飞速进步。</p>
+<h1 id="二、机器学习：让机器自己找规律"><a href="#二、机器学习：让机器自己找规律" class="headerlink" title="二、机器学习：让机器自己找规律"></a>二、机器学习：让机器自己找规律</h1><h2 id="2-1-什么是机器学习"><a href="#2-1-什么是机器学习" class="headerlink" title="2.1 什么是机器学习"></a>2.1 什么是机器学习</h2><p>想象你是一个外卖平台的运营人员。每天有上万个订单，你想预测：今天中午哪个区域的订单量最大？ 你可以看过去 30 天的数据：天气、星期几、附近有没有促销活动，然后找出规律。</p>
 <p>但你一个人看不过来这么多数据。于是你写了一个程序，让它自己去翻这些数据、自己找规律、自己给出预测。这个”自己从数据中找规律”的过程，就是机器学习（Machine Learning）。</p>
 <p>一句话定义：机器学习就是让计算机通过数据自动发现规律，而不是靠人手动编写规则。</p>
-<h3 id="2-2-三大学习方式"><a href="#2-2-三大学习方式" class="headerlink" title="2.2 三大学习方式"></a>2.2 三大学习方式</h3><p>机器学习按照”给机器多少提示”，可以分成三大类（这是最经典的分法，强化学习、自监督是另外的路线，后面会碰到）。用一个更生活化的场景来理解：</p>
+<h2 id="2-2-三大学习方式"><a href="#2-2-三大学习方式" class="headerlink" title="2.2 三大学习方式"></a>2.2 三大学习方式</h2><p>机器学习按照”给机器多少提示”，可以分成三大类（这是最经典的分法，强化学习、自监督是另外的路线，后面会碰到）。用一个更生活化的场景来理解：</p>
 <p>场景：期末考试结束了，班主任拿到了全班 50 个人的成绩单，想把同学们分成几个小组，方便安排寒假辅导。</p>
-<h4 id="方式一：监督学习（Supervised-Learning）"><a href="#方式一：监督学习（Supervised-Learning）" class="headerlink" title="方式一：监督学习（Supervised Learning）"></a>方式一：监督学习（Supervised Learning）</h4><p>班主任手里有每个人的总分和各科成绩，而且已经有人帮忙标好了”优秀 &#x2F; 良好 &#x2F; 需努力”的标签。班主任只需要让程序学习”什么样的分数对应什么标签”，以后来了新同学，程序直接就能判断他属于哪一档。</p>
+<h3 id="方式一：监督学习（Supervised-Learning）"><a href="#方式一：监督学习（Supervised-Learning）" class="headerlink" title="方式一：监督学习（Supervised Learning）"></a>方式一：监督学习（Supervised Learning）</h3><p>班主任手里有每个人的总分和各科成绩，而且已经有人帮忙标好了”优秀 &#x2F; 良好 &#x2F; 需努力”的标签。班主任只需要让程序学习”什么样的分数对应什么标签”，以后来了新同学，程序直接就能判断他属于哪一档。</p>
 <p>关键词：有标签的数据。 你告诉机器”答案是什么”，机器从中学习映射关系。</p>
-<h4 id="方式二：无监督学习（Unsupervised-Learning）"><a href="#方式二：无监督学习（Unsupervised-Learning）" class="headerlink" title="方式二：无监督学习（Unsupervised Learning）"></a>方式二：无监督学习（Unsupervised Learning）</h4><p>现在没人帮忙打标签了。班主任只有一堆裸分数据。但程序发现：有一拨人各科都在 90 分以上，有一拨人集中在 60-80 分之间，还有一拨人好几科不及格。程序把他们自动分成了三堆，但它不知道该叫”优秀”还是”学霸”，它只知道”这三堆人彼此不一样”。</p>
+<h3 id="方式二：无监督学习（Unsupervised-Learning）"><a href="#方式二：无监督学习（Unsupervised-Learning）" class="headerlink" title="方式二：无监督学习（Unsupervised Learning）"></a>方式二：无监督学习（Unsupervised Learning）</h3><p>现在没人帮忙打标签了。班主任只有一堆裸分数据。但程序发现：有一拨人各科都在 90 分以上，有一拨人集中在 60-80 分之间，还有一拨人好几科不及格。程序把他们自动分成了三堆，但它不知道该叫”优秀”还是”学霸”，它只知道”这三堆人彼此不一样”。</p>
 <p>关键词：没有标签。 机器自己在数据中发现结构和分组。</p>
-<h4 id="方式三：半监督学习（Semi-supervised-Learning）"><a href="#方式三：半监督学习（Semi-supervised-Learning）" class="headerlink" title="方式三：半监督学习（Semi-supervised Learning）"></a>方式三：半监督学习（Semi-supervised Learning）</h4><p>班主任只给了 5 个人的成绩标签（两个标了”优秀”，三个标了”需努力”），剩下 45 个人没有标签。程序先用这 5 个有标签的学习规律，再推测剩下 45 个人的分类。</p>
+<h3 id="方式三：半监督学习（Semi-supervised-Learning）"><a href="#方式三：半监督学习（Semi-supervised-Learning）" class="headerlink" title="方式三：半监督学习（Semi-supervised Learning）"></a>方式三：半监督学习（Semi-supervised Learning）</h3><p>班主任只给了 5 个人的成绩标签（两个标了”优秀”，三个标了”需努力”），剩下 45 个人没有标签。程序先用这 5 个有标签的学习规律，再推测剩下 45 个人的分类。</p>
 <p>关键词：少量标签 + 大量无标签数据。 用有限的线索撬动大量数据。</p>
-<p>三种方式对比 </p>
-<table>
+<h3 id="三种方式对比"><a href="#三种方式对比" class="headerlink" title="三种方式对比"></a>三种方式对比</h3><table>
 <thead>
 <tr>
 <th>对比项</th>
@@ -217,7 +261,446 @@
 </tr>
 </tbody></table>
 <p>记住这个就够了：看”有没有标签”。全有就是监督学习，全没有就是无监督学习，只有一点就是半监督学习。强化学习靠奖励反馈，不在这个口诀里。</p>
-</article><div class="post-copyright"><div class="post-copyright__author"><span class="post-copyright-meta"><i class="fas fa-circle-user fa-fw"></i>文章作者: </span><span class="post-copyright-info"><a href="https://gongyeqi.top">宫野琦</a></span></div><div class="post-copyright__type"><span class="post-copyright-meta"><i class="fas fa-square-arrow-up-right fa-fw"></i>文章链接: </span><span class="post-copyright-info"><a href="https://gongyeqi.top/2026/12/15/01-%E6%9C%BA%E5%99%A8%E5%AD%A6%E4%B9%A0%E4%B8%8E%E6%B7%B1%E5%BA%A6%E5%AD%A6%E4%B9%A0/">https://gongyeqi.top/2026/12/15/01-机器学习与深度学习/</a></span></div><div class="post-copyright__notice"><span class="post-copyright-meta"><i class="fas fa-circle-exclamation fa-fw"></i>版权声明: </span><span class="post-copyright-info">本博客所有文章除特别声明外，均采用 <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/" target="_blank">CC BY-NC-SA 4.0</a> 许可协议。转载请注明来源 <a href="https://gongyeqi.top" target="_blank">宫野琦的小站</a>！</span></div></div><div class="tag_share"><div class="post-meta__tag-list"><a class="post-meta__tags" href="/tags/%E6%9C%BA%E5%99%A8%E5%AD%A6%E4%B9%A0/">机器学习</a><a class="post-meta__tags" href="/tags/%E6%B7%B1%E5%BA%A6%E5%AD%A6%E4%B9%A0/">深度学习</a></div><div class="post-share"><div class="social-share" data-image="https://gitee.com/gyqjava/picture/raw/master/blog/neko01.png" data-sites="facebook,x,wechat,weibo,qq"></div><link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/butterfly-extsrc@1.1.6/sharejs/dist/css/share.min.css" media="print" onload="this.media='all'"><script src="https://cdn.jsdelivr.net/npm/butterfly-extsrc@1.1.6/sharejs/dist/js/social-share.min.js" defer></script></div></div><div class="post-reward"><div class="reward-button"><i class="fas fa-qrcode"></i>赞助</div><div class="reward-main"><ul class="reward-all"><li class="reward-item"><a href="/img/wechat.jpg" target="_blank"><img class="post-qr-code-img" src="/img/wechat.jpg" alt="微信"/></a><div class="post-qr-code-desc">微信</div></li><li class="reward-item"><a href="/img/alipay.jpg" target="_blank"><img class="post-qr-code-img" src="/img/alipay.jpg" alt="支付宝"/></a><div class="post-qr-code-desc">支付宝</div></li></ul></div></div><nav class="pagination-post" id="pagination"><a class="pagination-related full-width" href="/2026/07/25/%E7%A7%91%E7%9B%AE%E4%B8%80%E8%80%83%E8%AF%95%E5%85%A8%E5%A5%97%E5%8F%A3%E8%AF%80%E9%80%9F%E8%AE%B0/" title="科目一考试全套口诀速记"><div class="cover" style="background: var(--default-bg-color)"></div><div class="info text-right"><div class="info-1"><div class="info-item-1">下一篇</div><div class="info-item-2">科目一考试全套口诀速记</div></div><div class="info-2"><div class="info-item-1">科目一考试全套口诀速记（2026） 根据2026年最新《道路交通安全违法行为记分管理办法》及科目一考试大纲整理。2026年核心变化：记分档位调整为 12&#x2F;9&#x2F;6&#x2F;3&#x2F;1 五档（取消2分档）；新增新能源汽车安全、智能辅助驾驶考点；题库扩容至约2200题。  一、车速限速题口诀1：城市30、50；公路40、70详细解释：区分道路有无中心线，是科目一车速题核心考点，无特殊路况默认此标准：  无中心线窄路：城市道路最高30km&#x2F;h，乡村公路最高40km&#x2F;h  有中心线宽路：城市道路最高50km&#x2F;h，乡村公路最高70km&#x2F;h   城市道路 vs 公路区分技巧：路两边有楼房和行人→城市道路；路两边是树木绿化→公路。    道路类型 无中心线 有中心线    城市道路 30km&#x2F;h 50km&#x2F;h   公路 40km&#x2F;h 70km&#x2F;h   口诀2：特殊路况一律30详细解释：所有视线受阻、路况复杂、操作受限场景，最高车速统一30km&#x2F;h：雨天、雾天、冰雪、泥泞路面；车辆...</div></div></div></a></nav><hr class="custom-hr"/><div id="post-comment"><div class="comment-head"><div class="comment-headline"><i class="fas fa-comments fa-fw"></i><span> 评论</span></div></div><div class="comment-wrap"><div><div id="twikoo-wrap"></div></div></div></div></div><div class="aside-content" id="aside-content"><div class="card-widget card-info text-center"><div class="avatar-img"><img src="https://gitee.com/gyqjava/picture/raw/master/blog/neko01.png" onerror="this.onerror=null;this.src='/img/friend_404.gif'" alt="avatar"/></div><div class="author-info-name">宫野琦</div><div class="author-info-description">摸得浮生半日闲</div><div class="site-data"><a href="/archives/"><div class="headline">文章</div><div class="length-num">8</div></a><a href="/tags/"><div class="headline">标签</div><div class="length-num">16</div></a><a href="/categories/"><div class="headline">分类</div><div class="length-num">5</div></a></div><a id="card-info-btn" target="_blank" rel="noopener" href="https://github.com/limou2001"><i class="fab fa-github"></i><span>Follow Me</span></a><div class="card-info-social-icons"><a class="social-icon" href="https://github.com/limou2001" target="_blank" title="Github"><i class="fab fa-github"></i></a><a class="social-icon" href="https://blog.csdn.net/weixin_47201411" target="_blank" title="CSDN"><i class="fa fa-book-open"></i></a><a class="social-icon" href="https://wpa.qq.com/msgrd?v=3&amp;uin=1900096426&amp;site=qq&amp;menu=yes" target="_blank" title="QQ"><i class="fab fa-qq"></i></a><a class="social-icon" href="mailto:1900096426@qq.com" target="_blank" title="Email"><i class="fas fa-envelope-open-text"></i></a></div></div><div class="card-widget card-announcement"><div class="item-headline"><i class="fas fa-bullhorn fa-shake"></i><span>公告</span></div><div class="announcement_content">This is my Blog</div></div><div class="sticky_layout"><div class="card-widget" id="card-toc"><div class="item-headline"><i class="fas fa-stream"></i><span>目录</span><span class="toc-percentage"></span></div><div class="toc-content is-expand"><ol class="toc"><li class="toc-item toc-level-1"><a class="toc-link" href="#%E6%9C%BA%E5%99%A8%E5%AD%A6%E4%B9%A0%E4%B8%8E%E6%B7%B1%E5%BA%A6%E5%AD%A6%E4%B9%A0"><span class="toc-text">机器学习与深度学习</span></a><ol class="toc-child"><li class="toc-item toc-level-2"><a class="toc-link" href="#%E6%9C%BA%E5%99%A8%E5%AD%A6%E4%B9%A0%EF%BC%9A%E8%AE%A9%E6%9C%BA%E5%99%A8%E8%87%AA%E5%B7%B1%E6%89%BE%E8%A7%84%E5%BE%8B"><span class="toc-text">机器学习：让机器自己找规律</span></a><ol class="toc-child"><li class="toc-item toc-level-3"><a class="toc-link" href="#2-1-%E4%BB%80%E4%B9%88%E6%98%AF%E6%9C%BA%E5%99%A8%E5%AD%A6%E4%B9%A0"><span class="toc-text">2.1 什么是机器学习</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#2-2-%E4%B8%89%E5%A4%A7%E5%AD%A6%E4%B9%A0%E6%96%B9%E5%BC%8F"><span class="toc-text">2.2 三大学习方式</span></a><ol class="toc-child"><li class="toc-item toc-level-4"><a class="toc-link" href="#%E6%96%B9%E5%BC%8F%E4%B8%80%EF%BC%9A%E7%9B%91%E7%9D%A3%E5%AD%A6%E4%B9%A0%EF%BC%88Supervised-Learning%EF%BC%89"><span class="toc-text">方式一：监督学习（Supervised Learning）</span></a></li><li class="toc-item toc-level-4"><a class="toc-link" href="#%E6%96%B9%E5%BC%8F%E4%BA%8C%EF%BC%9A%E6%97%A0%E7%9B%91%E7%9D%A3%E5%AD%A6%E4%B9%A0%EF%BC%88Unsupervised-Learning%EF%BC%89"><span class="toc-text">方式二：无监督学习（Unsupervised Learning）</span></a></li><li class="toc-item toc-level-4"><a class="toc-link" href="#%E6%96%B9%E5%BC%8F%E4%B8%89%EF%BC%9A%E5%8D%8A%E7%9B%91%E7%9D%A3%E5%AD%A6%E4%B9%A0%EF%BC%88Semi-supervised-Learning%EF%BC%89"><span class="toc-text">方式三：半监督学习（Semi-supervised Learning）</span></a></li></ol></li></ol></li></ol></li></ol></div></div><div class="card-widget card-recent-post"><div class="item-headline"><i class="fas fa-history"></i><span>最新文章</span></div><div class="aside-list"><div class="aside-list-item no-cover"><div class="content"><a class="title" href="/2026/12/15/01-%E6%9C%BA%E5%99%A8%E5%AD%A6%E4%B9%A0%E4%B8%8E%E6%B7%B1%E5%BA%A6%E5%AD%A6%E4%B9%A0/" title="01-机器学习与深度学习">01-机器学习与深度学习</a><time datetime="2026-12-15T09:13:00.000Z" title="发表于 2026-12-15 17:13:00">2026-12-15</time></div></div><div class="aside-list-item no-cover"><div class="content"><a class="title" href="/2026/07/25/%E7%A7%91%E7%9B%AE%E4%B8%80%E8%80%83%E8%AF%95%E5%85%A8%E5%A5%97%E5%8F%A3%E8%AF%80%E9%80%9F%E8%AE%B0/" title="科目一考试全套口诀速记">科目一考试全套口诀速记</a><time datetime="2026-07-25T03:20:29.000Z" title="发表于 2026-07-25 11:20:29">2026-07-25</time></div></div><div class="aside-list-item"><a class="thumbnail" href="/2026/07/17/%E5%A4%A7%E6%A8%A1%E5%9E%8B%E9%95%BF%E4%BB%80%E4%B9%88%E6%A0%B7/" title="大模型长什么样"><img src="https://gitee.com/gyqjava/picture/raw/master/blog/5.png" onerror="this.onerror=null;this.src='/img/404.jpg'" alt="大模型长什么样"/></a><div class="content"><a class="title" href="/2026/07/17/%E5%A4%A7%E6%A8%A1%E5%9E%8B%E9%95%BF%E4%BB%80%E4%B9%88%E6%A0%B7/" title="大模型长什么样">大模型长什么样</a><time datetime="2026-07-17T03:37:00.000Z" title="发表于 2026-07-17 11:37:00">2026-07-17</time></div></div><div class="aside-list-item"><a class="thumbnail" href="/2026/07/10/%E5%AE%9A%E5%88%B6%E5%A4%A7%E6%A8%A1%E5%9E%8B%E7%9A%84%E4%B8%89%E7%A7%8D%E6%96%B9%E5%BC%8F%E2%80%94%E2%80%94Prompt%E3%80%81RAG%E3%80%81Fine-tuning%20%E6%80%8E%E4%B9%88%E9%80%89/" title="定制大模型的三种方式——Prompt、RAG、Fine-tuning 怎么选"><img src="https://gitee.com/gyqjava/picture/raw/master/blog/4.png" onerror="this.onerror=null;this.src='/img/404.jpg'" alt="定制大模型的三种方式——Prompt、RAG、Fine-tuning 怎么选"/></a><div class="content"><a class="title" href="/2026/07/10/%E5%AE%9A%E5%88%B6%E5%A4%A7%E6%A8%A1%E5%9E%8B%E7%9A%84%E4%B8%89%E7%A7%8D%E6%96%B9%E5%BC%8F%E2%80%94%E2%80%94Prompt%E3%80%81RAG%E3%80%81Fine-tuning%20%E6%80%8E%E4%B9%88%E9%80%89/" title="定制大模型的三种方式——Prompt、RAG、Fine-tuning 怎么选">定制大模型的三种方式——Prompt、RAG、Fine-tuning 怎么选</a><time datetime="2026-07-10T02:24:00.000Z" title="发表于 2026-07-10 10:24:00">2026-07-10</time></div></div><div class="aside-list-item"><a class="thumbnail" href="/2026/07/09/Embedding%20%E4%B8%8E%E5%90%91%E9%87%8F/" title="Embedding 与向量"><img src="https://gitee.com/gyqjava/picture/raw/master/blog/3.png" onerror="this.onerror=null;this.src='/img/404.jpg'" alt="Embedding 与向量"/></a><div class="content"><a class="title" href="/2026/07/09/Embedding%20%E4%B8%8E%E5%90%91%E9%87%8F/" title="Embedding 与向量">Embedding 与向量</a><time datetime="2026-07-09T06:03:00.000Z" title="发表于 2026-07-09 14:03:00">2026-07-09</time></div></div></div></div></div></div></main><footer id="footer"><div class="footer-other"><div class="footer-copyright"><span class="copyright">&copy;&nbsp;2026 By 宫野琦</span></div><div class="footer_custom_text"><span class="footer-icp"><i class="fa-solid fa-shield-halved"></i> <a href="https://beian.miit.gov.cn/" target="_blank" rel="nofollow noopener">陕ICP备2025060542号</a></span></div></div></footer></div><div id="rightside"><div id="rightside-config-hide"><button id="readmode" type="button" title="阅读模式"><i class="fas fa-book-open"></i></button><button id="darkmode" type="button" title="日间和夜间模式切换"><i class="fas fa-adjust"></i></button><button id="hide-aside-btn" type="button" title="单栏和双栏切换"><i class="fas fa-arrows-alt-h"></i></button></div><div id="rightside-config-show"><button id="rightside-config" type="button" title="设置"><i class="fas fa-cog fa-spin"></i></button><button class="close" id="mobile-toc-button" type="button" title="目录"><i class="fas fa-list-ul"></i></button><a id="to_comment" href="#post-comment" title="前往评论"><i class="fas fa-comments"></i></a><button id="go-up" type="button" title="回到顶部"><span class="scroll-percent"></span><i class="fas fa-arrow-up"></i></button></div></div><div><script src="/js/utils.js?v=5.5.5"></script><script src="/js/main.js?v=5.5.5"></script><script src="https://cdn.jsdelivr.net/npm/@fancyapps/ui@6.1.14/dist/fancybox/fancybox.umd.min.js"></script><div class="js-pjax"><script>(() => {
+<h1 id="三、监督学习：给机器一本带答案的习题集"><a href="#三、监督学习：给机器一本带答案的习题集" class="headerlink" title="三、监督学习：给机器一本带答案的习题集"></a>三、监督学习：给机器一本带答案的习题集</h1><h2 id="3-1-核心思路"><a href="#3-1-核心思路" class="headerlink" title="3.1 核心思路"></a>3.1 核心思路</h2><p>三种方式里，监督学习最直观，后面讲的神经网络训练也沿用它的流程，所以先把它讲透。</p>
+<p>监督学习的逻辑，就像你做数学练习册：</p>
+<p>1练习册上有题目（输入数据）和标准答案（标签）</p>
+<p>2你做完题，对答案，发现错了就分析原因</p>
+<p>3反复练习，直到你的答案和标准答案越来越接近</p>
+<p>4考试的时候，遇到新题，你就能做出正确答案了</p>
+<p>机器也一样：喂给它带有”正确答案”的训练数据，它从中学习”输入→输出”的映射关系，学完之后面对新的输入，就能给出预测。</p>
+<h2 id="3-2-两大任务类型"><a href="#3-2-两大任务类型" class="headerlink" title="3.2 两大任务类型"></a>3.2 两大任务类型</h2><p>监督学习主要干两件事：</p>
+<p>●分类（Classification）：答案是离散的类别。比如：这篇文章是”正面评价”还是”负面评价”？这张照片里是”猫”还是”狗”？</p>
+<p>●回归（Regression）：答案是连续的数值。比如：根据面积和楼层，这套房子值多少钱？根据历史数据，下个月的气温是多少度？</p>
+<p>一个简单的区分方法：如果答案是”是什么”，就是分类；如果答案是”是多少”，就是回归。</p>
+<h2 id="3-3-用线性回归理解学习过程"><a href="#3-3-用线性回归理解学习过程" class="headerlink" title="3.3 用线性回归理解学习过程"></a>3.3 用线性回归理解学习过程</h2><p>我们用一个最简单的例子来拆解”机器是怎么学习的”。</p>
+<p>场景：你想根据每天的学习时长预测期末考试分数。你收集了 10 个同学的数据：</p>
+<table>
+<thead>
+<tr>
+<th>每天学习时长（小时）</th>
+<th>期末分数</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>1</td>
+<td>45</td>
+</tr>
+<tr>
+<td>2</td>
+<td>55</td>
+</tr>
+<tr>
+<td>3</td>
+<td>58</td>
+</tr>
+<tr>
+<td>4</td>
+<td>68</td>
+</tr>
+<tr>
+<td>5</td>
+<td>72</td>
+</tr>
+<tr>
+<td>…</td>
+<td>…</td>
+</tr>
+</tbody></table>
+<p>把这些数据画在坐标轴上，横轴是学习时长，纵轴是分数。你会发现这些点大致沿着一条直线分布：</p>
+<p><img src="https://gitee.com/gyqjava/picture/raw/master/blog/20261215231858800.png" alt="img"></p>
+<p>图：线性回归的核心就是在一堆散点中找到一条最能代表趋势的直线（图源：Wikimedia Commons，公共领域）</p>
+<p>我们想找到这条直线的方程：</p>
+<p>分数 &#x3D; w × 学习时长 + b</p>
+<p>这里的 w（斜率，也叫权重）和 b（截距，也叫偏置）就是我们要找的东西。整个学习过程分四步：</p>
+<h4 id="第一步：瞎猜一个起点"><a href="#第一步：瞎猜一个起点" class="headerlink" title="第一步：瞎猜一个起点"></a>第一步：瞎猜一个起点</h4><p>一开始机器不知道 w 和 b 是多少，就随便猜一个，比如 w&#x3D;5，b&#x3D;30。</p>
+<h4 id="第二步：算差距（损失函数）"><a href="#第二步：算差距（损失函数）" class="headerlink" title="第二步：算差距（损失函数）"></a>第二步：算差距（损失函数）</h4><p>用猜的公式算一下：学习 4 小时的同学，预测分数 &#x3D; 5×4+30 &#x3D; 50 分。但实际分数是 68 分，差了 18 分。</p>
+<p>把所有同学的”预测值和真实值的差距”加起来（为了避免正负抵消，通常取差值的平方再求和），就得到了一个数字，叫损失值（Loss）。损失值越大，说明猜得越离谱。</p>
+<p>损失函数就是一把尺子：它衡量”机器当前的预测离正确答案有多远”。</p>
+<h4 id="第三步：调整方向（梯度下降）"><a href="#第三步：调整方向（梯度下降）" class="headerlink" title="第三步：调整方向（梯度下降）"></a>第三步：调整方向（梯度下降）</h4><p>现在我们知道猜错了，但该往哪个方向调？把 w 调大还是调小？这就需要梯度下降。</p>
+<p>想象你蒙着眼睛站在一座山上，目标是走到山谷最低处。你看不见路，但你能感觉脚下的坡度，哪边更陡就往哪边走。每走一步，你就重新感受坡度，再决定下一步的方向。</p>
+<p>数学上，”感受坡度”就是对损失函数求导（求梯度），”迈一步”就是沿着梯度的反方向调整 w 和 b。梯度指向损失上升最快的方向，所以要往相反方向走，写成公式就是 θ ← θ − η∇L（θ 代表 w 和 b，η 是每一步迈多大，叫学习率，∇L 是损失的梯度）。</p>
+<p><img src="https://gitee.com/gyqjava/picture/raw/master/blog/20261215231912908.gif" alt="img"></p>
+<p>图：梯度下降的过程，三个不同起点（初始参数）沿曲面逐步走向谷底（损失最小值）。注意不同起点可能到达不同的”山谷”。这是示意复杂地形，前面线性回归的损失曲面只有一个谷底，神经网络才会有多个山谷（图源：Wikimedia Commons，CC0 公共领域）</p>
+<h4 id="第四步：控制步伐（学习率）"><a href="#第四步：控制步伐（学习率）" class="headerlink" title="第四步：控制步伐（学习率）"></a>第四步：控制步伐（学习率）</h4><p>下山的时候，步子迈太大容易跨过山谷冲到对面山坡上去；步子迈太小走半天都走不到。这个”每一步迈多大”由一个参数控制，叫学习率（Learning Rate）。</p>
+<p>●学习率太大：模型在最优解附近来回跳，始终找不到最低点。</p>
+<p>●学习率太小：训练速度极慢；在神经网络这种有很多”山谷”的地形里，还更容易困在一个”假山谷”（局部最优）里出不来。</p>
+<p>整个学习过程就是：猜一个答案 → 算差多少 → 找下降方向 → 迈一步调整 → 再算差多少 → 再调整…… 循环往复，直到损失值小到不再明显变化。</p>
+<h2 id="3-4-从一个变量到多个变量"><a href="#3-4-从一个变量到多个变量" class="headerlink" title="3.4 从一个变量到多个变量"></a>3.4 从一个变量到多个变量</h2><p>现实中，考试分数不可能只由学习时长决定。睡眠质量、课堂效率、是否有课外辅导……都会影响。</p>
+<p>当输入变量从一个变成多个时，公式变成了：</p>
+<p>分数 &#x3D; w₁×学习时长 + w₂×睡眠时间 + w₃×课堂效率 + … + b</p>
+<p>原理完全一样，只是现在要同时调整多个 w。但有一个新问题：特征缩放（Feature Scaling）。</p>
+<p>假设”学习时长”的范围是 110 小时，而”课堂笔记字数”是 5005000 字。字数的数值范围比时长大得多，如果不做处理，梯度下降的更新方向会被数值大的”字数”主导，收敛很慢（要迭代很多次才能找到合适的参数），要算距离的算法（比如后面的 K-Means）还会偏向它，忽略”时长”。就像考试的时候，一道 100 分的大题会让你忽略旁边 5 分的填空题。</p>
+<p>解决方法：把所有特征统一缩放到差不多的范围（比如 0 到 1 之间），这样每个特征都有公平的机会影响结果。</p>
+<h2 id="3-5-常见的监督学习算法"><a href="#3-5-常见的监督学习算法" class="headerlink" title="3.5 常见的监督学习算法"></a>3.5 常见的监督学习算法</h2><p>除了线性回归，还有一些常见的监督学习算法：</p>
+<table>
+<thead>
+<tr>
+<th>算法</th>
+<th>一句话解释</th>
+<th>擅长场景</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>逻辑回归</td>
+<td>虽然名字里有”回归”，但它是用来做分类的（输出一个概率值）</td>
+<td>是&#x2F;否类的判断</td>
+</tr>
+<tr>
+<td>决策树</td>
+<td>像流程图一样，一步步问问题，最终到达答案</td>
+<td>规则清晰的分类</td>
+</tr>
+<tr>
+<td>随机森林</td>
+<td>种一堆决策树，让它们投票决定结果</td>
+<td>提升决策树的准确率</td>
+</tr>
+<tr>
+<td>支持向量机</td>
+<td>在数据点之间画一条”最宽的分界线”</td>
+<td>小数据集的分类</td>
+</tr>
+<tr>
+<td>神经网络</td>
+<td>模仿人脑结构，用大量神经元层层处理信息（后面重点讲）</td>
+<td>图像、语音等复杂任务</td>
+</tr>
+</tbody></table>
+<h2 id="3-6-监督学习的优缺点"><a href="#3-6-监督学习的优缺点" class="headerlink" title="3.6 监督学习的优缺点"></a>3.6 监督学习的优缺点</h2><p>优点：效果通常最好，训练流程清晰透明。</p>
+<p>缺点：</p>
+<p>●需要大量高质量的标注数据，标注成本高，有句话叫”多少人工，多少智能”</p>
+<p>●有过拟合的风险：模型把训练数据记得太死，遇到新数据就懵了。就像一个学生把练习册上的题倒背如流，但考试换了个说法就不会做了</p>
+<h1 id="四、无监督学习：没有答案也能找到规律"><a href="#四、无监督学习：没有答案也能找到规律" class="headerlink" title="四、无监督学习：没有答案也能找到规律"></a>四、无监督学习：没有答案也能找到规律</h1><h2 id="4-1-核心思路"><a href="#4-1-核心思路" class="headerlink" title="4.1 核心思路"></a>4.1 核心思路</h2><p>无监督学习就像你走进一个完全陌生的学校食堂，没人告诉你菜品的分类。但你环顾四周，发现左边一排全是面食，中间是炒菜，右边是甜品，你自己就把它们分好了。</p>
+<p>没有标签、没有”正确答案”，机器纯粹靠数据本身的内在结构来发现规律。</p>
+<h2 id="4-2-三大典型任务"><a href="#4-2-三大典型任务" class="headerlink" title="4.2 三大典型任务"></a>4.2 三大典型任务</h2><h3 id="聚类（Clustering）：自动分组"><a href="#聚类（Clustering）：自动分组" class="headerlink" title="聚类（Clustering）：自动分组"></a>聚类（Clustering）：自动分组</h3><p>K-Means 算法是最经典的聚类方法。它的过程就像班里选课代表：</p>
+<p>1指定人数：老师说”我们选 3 个课代表”（设定 K&#x3D;3）</p>
+<p>2随机指定：随机挑 3 个人当临时课代表</p>
+<p>3站队：其他同学各自走到离自己最近的课代表旁边</p>
+<p>4重新选：每一队选出”站在最中间”的位置当新课代表（只是类比，算法里这个中心是这队的平均位置，那个位置上不一定正好站着某个同学）</p>
+<p>5重复：大家重新站队，再重新选课代表……直到队伍不再变化</p>
+<p>最终，全班就被稳定地分成了 3 个小组。</p>
+<p><img src="https://gitee.com/gyqjava/picture/raw/master/blog/20261215232034607.gif" alt="img"></p>
+<p>图：K-Means 聚类的收敛过程。彩色区域代表不同的分组，黑线是分组边界，每一帧都在重新计算中心点并重新分配数据（图源：Wikimedia Commons，CC BY-SA 4.0）</p>
+<p>K-Means 在商业中的典型应用是用户分群：电商平台根据用户的购买频率、消费金额、最近一次消费时间等维度，把用户分成”高价值活跃用户””偶尔购物用户””即将流失用户”等群体，然后对不同群体采取不同的营销策略。</p>
+<p>K-Means 按距离分组，对特征缩放很敏感。如果”月消费金额”是几千块，而”购买次数”只有个位数，不做缩放的话，金额会完全主导分组结果。</p>
+<h3 id="降维（Dimensionality-Reduction）：化繁为简"><a href="#降维（Dimensionality-Reduction）：化繁为简" class="headerlink" title="降维（Dimensionality Reduction）：化繁为简"></a>降维（Dimensionality Reduction）：化繁为简</h3><p>聚类解决的是分组。另一类常见问题是特征太多，这时要用降维。想象你要向别人描述班里每个同学，维度可以有很多：身高、体重、性别、成绩、兴趣爱好、家庭住址……但如果只是为了帮老师安排座位，你可能只需要关注”视力”和”身高”这两个维度就够了。</p>
+<p>PCA（主成分分析） 就是实现降维的一种算法：把原来的很多个维度做线性组合，变成少数几个互相垂直的新维度（叫主成分），让数据在这几个新维度上尽量保留原来的差异（方差）。注意它不是把原来的某几列挑出来、其余删掉，新维度是原来各列混合出来的，所以降维之后的每一列，通常不再对应”身高””视力”这种具体含义。上面”只看视力和身高”的例子，讲的是降维的动机，挑出原来几列的做法叫特征选择，是另一回事。</p>
+<p>PCA 的一个经典应用是图像压缩：一张高清照片有上百万个像素点（维度很高），但其中很多信息是冗余的。通过 PCA 降维，可以在几乎不影响画质的前提下大幅减小文件体积。</p>
+<h3 id="异常检测（Anomaly-Detection）：找出”异类”"><a href="#异常检测（Anomaly-Detection）：找出”异类”" class="headerlink" title="异常检测（Anomaly Detection）：找出”异类”"></a>异常检测（Anomaly Detection）：找出”异类”</h3><p>除了分组和压缩，还有一类需求反过来，专门找不合群的数据：在一堆正常数据中找出不正常的那几个。比如银行系统监测到你平时每天消费几百块，突然某天半夜有一笔 5 万的境外转账：系统就会判定这笔交易”异常”。</p>
+<p>孤立森林（Isolation Forest）就是做这件事的经典算法：正常的数据点因为互相靠近所以很难被单独隔离出来，而异常点因为和大家不一样所以很容易被隔开。</p>
+<h2 id="4-3-无监督学习的优缺点"><a href="#4-3-无监督学习的优缺点" class="headerlink" title="4.3 无监督学习的优缺点"></a>4.3 无监督学习的优缺点</h2><p>优点：不需要标注数据，成本低；适合探索未知数据的内在结构。</p>
+<p>缺点：结果难以量化评估（”分成 3 组”到底好不好？没有标准答案）；有时分出来的结果很难解释。</p>
+<h1 id="五、半监督学习：用一点线索撬动大量数据"><a href="#五、半监督学习：用一点线索撬动大量数据" class="headerlink" title="五、半监督学习：用一点线索撬动大量数据"></a>五、半监督学习：用一点线索撬动大量数据</h1><h2 id="5-1-为什么需要它"><a href="#5-1-为什么需要它" class="headerlink" title="5.1 为什么需要它"></a>5.1 为什么需要它</h2><p>前面讲监督学习的缺点时说过，标注数据太贵了。</p>
+<p>举个例子：你是一个短视频平台的工程师，每天用户上传几百万条视频，你需要给它们打标签（美食、旅行、搞笑、知识……）。请人工一条条看？那得雇多少人？</p>
+<p>但如果你只标注了 1000 条视频（只占总量的千分之一），能不能用这 1000 条去撬动剩下几百万条？这就是半监督学习要解决的问题。</p>
+<h2 id="5-2-自训练（Self-Training）：学生代课的故事"><a href="#5-2-自训练（Self-Training）：学生代课的故事" class="headerlink" title="5.2 自训练（Self-Training）：学生代课的故事"></a>5.2 自训练（Self-Training）：学生代课的故事</h2><p>半监督学习中有一种经典方法叫自训练，逻辑是这样的：</p>
+<p>1用那 1000 条有标签的视频，训练一个”初级模型”</p>
+<p>2让这个初级模型去给那些没有标签的视频打”临时标签”（伪标签）</p>
+<p>3把伪标签的视频也加进来，重新训练一个更强的模型</p>
+<p>4用更强的模型再去修正之前的伪标签……如此循环</p>
+<p>就像班里成绩最好的同学代课：他先自学一遍教材，然后给全班讲课。讲完一遍后，有同学提出疑问，他再去研究、再讲一遍。几轮下来，他自己的理解也更深了，全班的学习效果也越来越好。</p>
+<h2 id="5-3-半监督学习的现状"><a href="#5-3-半监督学习的现状" class="headerlink" title="5.3 半监督学习的现状"></a>5.3 半监督学习的现状</h2><p>自训练这类方法听起来很划算，实际用得多吗？半监督学习要解决的是”标注少、没标注的数据多”的问题。大模型时代，这个问题有了不少新解法，比如后面讲大模型时会看到，先用海量没有标注的文本训练（这种做法叫自监督），再用少量标注好的数据进一步调整。所以单独拿”半监督”这个名字出来用的场合，不算特别多。</p>
+<p>不过它和深度学习并不互相排斥：半监督是按”怎么用标签”分的类，深度学习是按”用什么模型”分的类，两者可以叠在一起。比如伪标签、自训练（先用少量标注数据训一个模型，给没标注的数据打伪标签，再一起训练），就常常配合深度网络使用。实际要不要用，取决于你的标注预算和任务。</p>
+<p>记住这个就够了：半监督学习是一类”花小钱办大事”的方法，可以和深度网络结合；用不用，看标注预算和任务。</p>
+<h1 id="六、从机器学习到神经网络：为什么要”更深一层”"><a href="#六、从机器学习到神经网络：为什么要”更深一层”" class="headerlink" title="六、从机器学习到神经网络：为什么要”更深一层”"></a>六、从机器学习到神经网络：为什么要”更深一层”</h1><h2 id="6-1-机器学习的瓶颈"><a href="#6-1-机器学习的瓶颈" class="headerlink" title="6.1 机器学习的瓶颈"></a>6.1 机器学习的瓶颈</h2><p>传统机器学习有个很大的负担：特征工程。</p>
+<p>假设你想让机器识别一张照片里是不是一只猫。用传统方法，你得先人工告诉机器”注意看有没有尖耳朵””注意看有没有胡须””注意看眼睛的形状”，这些特征都得人类专家来设计。</p>
+<p>这就像你要教一个外星人认猫，你得先解释什么是耳朵、什么是胡须、什么是眼睛……累死人不偿命。</p>
+<h2 id="6-2-神经网络的出发点"><a href="#6-2-神经网络的出发点" class="headerlink" title="6.2 神经网络的出发点"></a>6.2 神经网络的出发点</h2><p>科学家们想：人脑是怎么认出猫的？人脑并没有一个”猫的规则手册”，而是通过大约 860 亿个神经元相互连接、传递信号来完成认知的。</p>
+<p>能不能模仿这个结构，造一个”数字大脑”？</p>
+<p>这就是神经网络（Neural Network）的核心思想：用数学模型模仿人脑神经元的连接方式，让机器自动学习特征，不再依赖人工设计规则。</p>
+<h2 id="6-3-从感知机到深度神经网络"><a href="#6-3-从感知机到深度神经网络" class="headerlink" title="6.3 从感知机到深度神经网络"></a>6.3 从感知机到深度神经网络</h2><p>想法有了，真正做出来却花了几十年，神经网络的演化经历了三个阶段：</p>
+<p>阶段一：感知机（1957 年）</p>
+<p>最简单的结构，只有一层输入、一层输出，做的事情很简单：把输入加权求和，看结果有没有超过某个阈值。就像学校门口的保安，只看”有没有校徽”来决定放不放行。</p>
+<p>但感知机太弱了，很多稍微复杂的问题它都解决不了。1969 年，明斯基和派珀特出版专著《感知机》严厉批评它，再加上当时算力和数据都跟不上，神经网络研究一度陷入低谷，直到 1980 年代中期才重新热起来。</p>
+<p>阶段二：神经网络（1986 年重新崛起）</p>
+<p>关键改进是在输入和输出之间加入了隐藏层，它相当于一个中间加工站。信息进来后，先在隐藏层里被加工处理，再输出结果。这样就能处理更复杂的问题了。</p>
+<p>1986 年，Rumelhart、Hinton 等人重新发现并广泛推广了反向传播算法，让多层神经网络终于有了有效的训练方法。</p>
+<p>阶段三：深度神经网络（2010 年代）</p>
+<p>把隐藏层从一两层变成几十层甚至上千层，这就是深度学习（Deep Learning）。</p>
+<p>为什么之前不加这么多层？因为三样东西不够：</p>
+<p>1算力：层数越多计算量越大，以前的计算机跑不动</p>
+<p>2数据：模型越复杂需要的训练数据越多，以前没这么多数据</p>
+<p>3算法：层数太多会出现”梯度消失”等技术问题（误差一层层往前传时越传越小，前面的层几乎学不到东西），以前没有好的解决方案</p>
+<p>直到 GPU 被用来加速深度学习训练，互联网积累了海量数据，加上一系列算法创新，深度学习才真正起飞。</p>
+<p>一句话总结：感知机→神经网络→深度神经网络，核心变化就是”中间的隐藏层越来越多”，能学到的东西也越来越复杂。</p>
+<h1 id="七、神经网络的核心优势：告别手动规则"><a href="#七、神经网络的核心优势：告别手动规则" class="headerlink" title="七、神经网络的核心优势：告别手动规则"></a>七、神经网络的核心优势：告别手动规则</h1><p>回到”认猫”的例子。</p>
+<p>传统机器学习的流程：拍照 → 人工提取特征（轮廓、颜色、纹理……） → 输入模型 → 输出”是猫&#x2F;不是猫”</p>
+<p>深度学习的流程：拍照 → 直接扔进神经网络 → 输出”是猫&#x2F;不是猫”</p>
+<p>中间那个又累又容易出错的”人工提取特征”环节，被神经网络自己完成了。这就是深度学习最大的优势：端到端学习（End-to-End Learning），从原始数据到最终结果，一步到位，中间不需要人类干预。</p>
+<p>这意味着：</p>
+<p>●你不需要成为”猫的专家”才能训练一个识别猫的模型</p>
+<p>●你只需要准备大量的猫和非猫的图片（带标签），扔进网络训练就行</p>
+<p>●网络自己会学到”什么特征代表猫”</p>
+<p>以前做图像处理需要一个团队的工程师手动写滤波器、边缘检测器、特征提取器。现在一个工程师加一块显卡加一个数据集就能搞定。</p>
+<h1 id="八、神经元与激活函数：网络的最小零件"><a href="#八、神经元与激活函数：网络的最小零件" class="headerlink" title="八、神经元与激活函数：网络的最小零件"></a>八、神经元与激活函数：网络的最小零件</h1><h2 id="8-1-一个神经元在做什么"><a href="#8-1-一个神经元在做什么" class="headerlink" title="8.1 一个神经元在做什么"></a>8.1 一个神经元在做什么</h2><p>知道了神经网络能自己学特征，接下来先拆开看它最小的零件：神经元。</p>
+<p>一个人工神经元的工作流程非常简单：</p>
+<p><img src="https://gitee.com/gyqjava/picture/raw/master/blog/20261215231547419.png" alt="img"></p>
+<p>图：从左到右先对输入信号乘权重加偏置求和，再经过激活函数引入非线性，算出神经元输出。</p>
+<p>1接收信号：从上一层接收多个输入值 x₁, x₂, x₃…</p>
+<p>2加权求和：每个输入乘以对应的权重 w，再加上一个偏置 b，得到 z &#x3D; w₁x₁ + w₂x₂ + … + b</p>
+<p>3激活：把 z 通过一个激活函数，得到最终输出</p>
+<p>就像你决定周末要不要出门：天气好（+3 分）、朋友约了（+5 分）、作业没写完（-4 分）。加起来得 4 分，超过了你的”出门阈值”（3 分），于是你决定出门。</p>
+<p>这个”加权打分→跟阈值比较→做决定”的过程，就是一个神经元干的事。</p>
+<h2 id="8-2-为什么需要激活函数"><a href="#8-2-为什么需要激活函数" class="headerlink" title="8.2 为什么需要激活函数"></a>8.2 为什么需要激活函数</h2><p>如果没有激活函数，不管你叠多少层神经元，最终的效果和只有一层是完全一样的，因为”线性函数的组合还是线性函数”。</p>
+<p>这就像不管你串联多少根直尺，结果还是一条直线，永远画不出曲线。</p>
+<p>而现实世界中的很多问题，需要用”曲线”来解决。看下面这张图：</p>
+<p><img src="https://cdn.nlark.com/yuque/0/2026/png/1445217/1773895790842-6b228c5a-b751-4e6a-a4ee-13dfdfb32e1b.png?x-oss-process=image/watermark,type_d3F5LW1pY3JvaGVp,size_9,text_6bG855quQUnlupTnlKjorq3nu4PokKU=,color_FFFFFF,shadow_50,t_80,g_se,x_10,y_10" alt="img"></p>
+<p>图：红色点（A 类）聚集在中心，蓝色点（B 类）分布在外圈，形成一个环形分布。左图：不管你怎么画直线（没有激活函数的效果），都无法把红蓝两类分开。右图：有了激活函数引入的非线性能力，神经网络就能学会画出一条圆形的”曲线边界”，完美地把两类数据分开</p>
+<p>激活函数的作用就是引入”非线性”，让神经网络能够学习各种复杂的曲线形状，从而解决复杂问题。</p>
+<h2 id="8-3-常见的激活函数"><a href="#8-3-常见的激活函数" class="headerlink" title="8.3 常见的激活函数"></a>8.3 常见的激活函数</h2><table>
+<thead>
+<tr>
+<th>激活函数</th>
+<th>特点</th>
+<th>形象比喻</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Sigmoid</td>
+<td>输出在 0~1 之间，平滑过渡</td>
+<td>音量旋钮：慢慢转大</td>
+</tr>
+<tr>
+<td>Tanh</td>
+<td>输出在 -1~1 之间</td>
+<td>跷跷板：两头有限</td>
+</tr>
+<tr>
+<td>ReLU</td>
+<td>小于 0 的全砍掉，大于 0 的原样通过</td>
+<td>单向门：负的不让过，正的随便过</td>
+</tr>
+<tr>
+<td>Softmax</td>
+<td>把多个输出转换成概率，加起来等于 1</td>
+<td>投票统计：把票数转换成百分比</td>
+</tr>
+</tbody></table>
+<p>下面是最经典的 Sigmoid 激活函数的图像。可以看到它把任意大小的输入值都”压缩”到了 0 到 1 之间：</p>
+<p><img src="https://gitee.com/gyqjava/picture/raw/master/blog/20261215231547144.png" alt="img"></p>
+<p>图：Sigmoid 函数的 S 形曲线。输入很小时输出接近 0，输入很大时输出接近 1，中间区域平滑过渡（图源：Wikimedia Commons，公共领域）</p>
+<p>其中 ReLU 是目前最常用的，因为它计算简单、效果好。Softmax 通常放在网络的最后一层，用于多分类问题。</p>
+<p>记住这个就够了：激活函数是神经网络的”非线性开关”，没有它，再深的网络也只能画直线。</p>
+<h1 id="九、前向传播与反向传播：网络是怎么”学习”的"><a href="#九、前向传播与反向传播：网络是怎么”学习”的" class="headerlink" title="九、前向传播与反向传播：网络是怎么”学习”的"></a>九、前向传播与反向传播：网络是怎么”学习”的</h1><h2 id="9-1-网络的基本结构"><a href="#9-1-网络的基本结构" class="headerlink" title="9.1 网络的基本结构"></a>9.1 网络的基本结构</h2><p>神经元按层拼起来就是网络。网络又是怎么学会调整这些权重的？先看它的结构。</p>
+<p>一个标准的神经网络由三部分构成：</p>
+<p>●输入层：接收原始数据（比如一张图片的像素值）</p>
+<p>●隐藏层：中间的”加工车间”，可以有很多层，每层有多个神经元</p>
+<p>●输出层：给出最终结果（比如”这是猫”的概率）</p>
+<p>深度 &#x3D; 隐藏层的层数；宽度 &#x3D; 每层的神经元个数。</p>
+<p>在全连接层中，上一层的每个神经元都和下一层的每个神经元相连，就像全班每个人都认识其他班所有人。</p>
+<p><img src="https://cdn.nlark.com/yuque/0/2026/png/1445217/1795416610685-3ed7cdfb-8ce1-4a58-98a8-27e36b84ad50.png?x-oss-process=image/watermark,type_d3F5LW1pY3JvaGVp,size_9,text_6bG855quQUnlupTnlKjorq3nu4PokKU=,color_FFFFFF,shadow_50,t_80,g_se,x_10,y_10" alt="img"></p>
+<p>图：上方蓝线是前向传播算出预测结果并与真实标签对比误差，下方橙线是反向传播按链式法则算出梯度后交由优化器改权重。</p>
+<h2 id="9-2-前向传播：从输入到输出"><a href="#9-2-前向传播：从输入到输出" class="headerlink" title="9.2 前向传播：从输入到输出"></a>9.2 前向传播：从输入到输出</h2><p>数据从输入层出发，逐层经过每个神经元的”加权求和→激活”操作，最终到达输出层，给出一个预测结果。这个过程叫前向传播（Forward Propagation）。</p>
+<p>整个过程是单向的：数据只往前走，不回头。</p>
+<h2 id="9-3-反向传播：从误差到调整"><a href="#9-3-反向传播：从误差到调整" class="headerlink" title="9.3 反向传播：从误差到调整"></a>9.3 反向传播：从误差到调整</h2><p>前向传播结束后，我们得到了一个预测值。拿它和真实标签一比，发现有误差。</p>
+<p>接下来的问题是：网络中有成千上万个权重参数，到底该调哪些？调多少？</p>
+<p>反向传播（Backpropagation）就是来解决这个问题的。它的逻辑是这样的：</p>
+<p>1计算总误差：用损失函数算出预测值和真实值的差距</p>
+<p>2从后往前追责：从输出层开始，逐层往回算”每个权重对误差贡献了多少”</p>
+<p>3按贡献调整：贡献大的权重多调一些，贡献小的少调一些（最基础的 SGD 是这样，后面的优化器会更讲究）</p>
+<p>这就像期末考试成绩不理想，你复盘时从最终分数开始倒推：是大题丢分多还是选择题？大题里面是计算错误还是概念不清？概念不清是哪一章的？层层追溯，找到最需要补强的地方。</p>
+<p>数学上，反向传播用的是微积分中的链式法则：像一条链子一样，从最后一环（输出层的误差）一环一环推回去（到每个权重对误差的影响），高效地算出每个参数该怎么调。</p>
+<h2 id="9-4-优化器：更高效的参数调整策略"><a href="#9-4-优化器：更高效的参数调整策略" class="headerlink" title="9.4 优化器：更高效的参数调整策略"></a>9.4 优化器：更高效的参数调整策略</h2><p>反向传播只算出每个参数该往哪个方向调，每一步迈多大、怎么迈，由优化器决定。最基础的优化方法是随机梯度下降（SGD）：每一步随机抽一小批数据算出梯度，沿着这个梯度指的最陡方向往下走（用全部数据算梯度的叫梯度下降 GD）。但它有缺点：容易卡在”假山谷”里出不来，而且速度慢。</p>
+<p>后来出现了更高效的优化器：</p>
+<table>
+<thead>
+<tr>
+<th>优化器</th>
+<th>改进思路</th>
+<th>比喻</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>动量法（Momentum）</td>
+<td>让参数更新保留上一步的”冲劲”，也就是给下山加上”惯性”，避免走走停停</td>
+<td>骑自行车下坡，靠惯性冲过小土坡</td>
+</tr>
+<tr>
+<td>自适应学习率（如 AdaGrad）</td>
+<td>自动调整步伐大小</td>
+<td>陡坡迈小步、缓坡迈大步</td>
+</tr>
+<tr>
+<td>Adam</td>
+<td>结合动量法和自适应学习率的优点</td>
+<td>既有惯性又会自动调速的智能自行车</td>
+</tr>
+<tr>
+<td>AdamW</td>
+<td>在 Adam 基础上把权重衰减单独拿出来处理，让参数别长得太大，抑制过拟合（参数个数不变，模型也没有变小）</td>
+<td>轻量化智能自行车，适合长途旅行</td>
+</tr>
+</tbody></table>
+<p>在大模型时代，AdamW 是最主流的优化器。</p>
+<h2 id="9-5-四大核心概念总结"><a href="#9-5-四大核心概念总结" class="headerlink" title="9.5 四大核心概念总结"></a>9.5 四大核心概念总结</h2><table>
+<thead>
+<tr>
+<th>概念</th>
+<th>作用</th>
+<th>什么时候用</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>输入数据</td>
+<td>提供原材料</td>
+<td>训练和推理都需要</td>
+</tr>
+<tr>
+<td>预测输出</td>
+<td>模型给出的结果</td>
+<td>训练和推理都有</td>
+</tr>
+<tr>
+<td>损失函数</td>
+<td>衡量”猜得准不准”</td>
+<td>训练时用，验证和测试评估时也会算，上线推理不用</td>
+</tr>
+<tr>
+<td>优化器</td>
+<td>指导”怎么调参数”</td>
+<td>只在训练时用</td>
+</tr>
+</tbody></table>
+<p>记住这个就够了：训练时四样东西都要用。真正部署使用时，只需要输入数据和模型就够了，损失函数和优化器就不需要了，就像考完试就不用再对答案了。</p>
+<h1 id="十、经典的深度神经网络架构"><a href="#十、经典的深度神经网络架构" class="headerlink" title="十、经典的深度神经网络架构"></a>十、经典的深度神经网络架构</h1><p>有了基本原理，我们来看几种最重要的网络结构。</p>
+<h2 id="10-1-卷积神经网络（CNN）：看图的专家"><a href="#10-1-卷积神经网络（CNN）：看图的专家" class="headerlink" title="10.1 卷积神经网络（CNN）：看图的专家"></a>10.1 卷积神经网络（CNN）：看图的专家</h2><p>CNN 是处理图像的王牌网络。它的核心零件有两个：</p>
+<h3 id="卷积层：用放大镜扫描图片"><a href="#卷积层：用放大镜扫描图片" class="headerlink" title="卷积层：用放大镜扫描图片"></a>卷积层：用放大镜扫描图片</h3><p>想象你拿一个小放大镜（卷积核，通常是 3×3 或 5×5 的小方格）在一张大照片上从左到右、从上到下地扫描。每扫到一个位置，放大镜就提取这个小区域的特征，这里有一条横线、那里有一个角、这里颜色突然变了。</p>
+<p>不同的卷积核关注不同的特征：有的专门找横线，有的专门找竖线，有的专门找颜色边界。</p>
+<p>层层递进：第一层卷积学到的是最基础的线条和边缘；第二层把这些线条组合成了”眼睛””鼻子”等部件；第三层把部件组合成了”猫脸””狗脸”等完整形态。这种从简单到复杂的层级化特征提取，正是 CNN 的精髓。</p>
+<h3 id="池化层：给图片”缩小”"><a href="#池化层：给图片”缩小”" class="headerlink" title="池化层：给图片”缩小”"></a>池化层：给图片”缩小”</h3><p>每做完一轮卷积，用池化层把特征图的尺寸缩小（比如取每个 2×2 区域的最大值）：</p>
+<p><img src="https://gitee.com/gyqjava/picture/raw/master/blog/20261215231548267.png" alt="img"></p>
+<p>图：最大池化（Max Pooling）的过程。用一个 2×2 的窗口在特征图上滑动，每个窗口内只保留最大值。4×4 的输入经过池化后变成了 2×2（图源：Wikimedia Commons，CC BY-SA 4.0）</p>
+<p>这样做有两个好处：</p>
+<p>1减少计算量</p>
+<p>2扩大卷积核的”视野”，图缩小了但卷积核大小不变，相当于它能”看到”的原图范围变大了</p>
+<h3 id="CNN-的经典结构"><a href="#CNN-的经典结构" class="headerlink" title="CNN 的经典结构"></a>CNN 的经典结构</h3><p>一个典型的 CNN 就是这样的流水线：</p>
+<p>输入图片 → [卷积→激活→池化] ×N → 全连接层 → 输出分类结果</p>
+<p>前半段（卷积+池化）负责提取特征，后半段（全连接层）负责根据特征做分类。</p>
+<p><img src="https://gitee.com/gyqjava/picture/raw/master/blog/20261215231548482.png" alt="img"></p>
+<p>图：前半段用卷积和池化提取由浅到深的特征，特征图尺寸逐级缩小、通道变厚，后半段经全连接层输出分类结果。</p>
+<h3 id="里程碑模型"><a href="#里程碑模型" class="headerlink" title="里程碑模型"></a>里程碑模型</h3><table>
+<thead>
+<tr>
+<th>模型</th>
+<th>年份</th>
+<th>关键贡献</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>LeNet</td>
+<td>1998</td>
+<td>早期 CNN 的代表作（LeNet-5），用于手写数字识别</td>
+</tr>
+<tr>
+<td>AlexNet</td>
+<td>2012</td>
+<td>在 ImageNet 大赛上大规模用 GPU 训练深度 CNN 取得突破，推动深度学习普及</td>
+</tr>
+<tr>
+<td>VGGNet</td>
+<td>2014</td>
+<td>证明了”堆叠多个小卷积核”比用一个大的更好</td>
+</tr>
+<tr>
+<td>GoogLeNet</td>
+<td>2014</td>
+<td>引入 Inception 模块，一层里同时用多种尺寸的卷积核</td>
+</tr>
+<tr>
+<td>ResNet</td>
+<td>2015</td>
+<td>引入残差连接，缓解了网络越深训练误差反而越高的问题</td>
+</tr>
+</tbody></table>
+<p>其中 ResNet 针对的是一个长期的难题：在它之前，网络层数一多就很难训练。早期的原因之一是梯度消失，后来靠合适的初始化和归一化层，几十层的网络已经能训起来了；但作者发现，网络继续加深，连训练集上的误差都会反而升高，这叫退化问题，它不是过拟合（过拟合是训练集上很好、新数据上变差）。</p>
+<p>ResNet 的做法很巧妙：允许数据”跳过”中间几层直接传到后面，如果中间这几层确实学不到有用的东西，数据可以直接绕道走。这种”快捷通道”叫残差连接（Residual Connection），让网络从十几层跃升到了上百层，论文里甚至试过一千多层。</p>
+<p><img src="https://cdn.nlark.com/yuque/0/2026/png/1445217/1795416611082-7ee57a85-5076-4429-a2fe-cfe1b8c258de.png?x-oss-process=image/watermark,type_d3F5LW1pY3JvaGVp,size_9,text_6bG855quQUnlupTnlKjorq3nu4PokKU=,color_FFFFFF,shadow_50,t_80,g_se,x_10,y_10" alt="img"></p>
+<p>图：输入 x 一路经过两层卷积得到 F(x)，另一路沿着下方快捷通道直接跳过，在末尾相加输出 F(x)+x，缓解深层网络的退化问题。</p>
+<h2 id="10-2-循环神经网络（RNN）：处理序列的专家"><a href="#10-2-循环神经网络（RNN）：处理序列的专家" class="headerlink" title="10.2 循环神经网络（RNN）：处理序列的专家"></a>10.2 循环神经网络（RNN）：处理序列的专家</h2><p>CNN 擅长处理图像（空间数据），但面对序列数据：比如一段话、一首歌、一组随时间变化的温度记录，就不那么顺手了（一维卷积也能处理序列，但只看得到局部窗口）。因为序列中前后的内容是有关联的：”我喜欢吃苹果”这句话，如果只看”苹果”两个字，你不知道说的是水果还是手机；但如果加上前面的”吃”，意思就明确了。</p>
+<p>RNN（Recurrent Neural Network）就是为处理这种前后有关联的序列数据而设计的。它的特点是：每处理一个时间步的数据，都会把当前的”记忆”传给下一个时间步。</p>
+<p>但原始的 RNN 有个大问题：记忆力太差。序列一长，前面的信息就被遗忘了，就像你看一本小说，看到最后已经忘了第一章讲了什么。</p>
+<p>为了解决这个问题，出现了两个改进版本：</p>
+<table>
+<thead>
+<tr>
+<th>变体</th>
+<th>核心机制</th>
+<th>比喻</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>LSTM（长短期记忆网络）</td>
+<td>设置了”遗忘门””输入门””输出门”三道阀门，控制哪些信息该记、该忘、该输出</td>
+<td>带有备忘录的笔记本，重要的用荧光笔标注</td>
+</tr>
+<tr>
+<td>GRU（门控循环单元）</td>
+<td>LSTM 的简化版，只有两道门，参数更少，效果差不多</td>
+<td>精简版备忘录</td>
+</tr>
+</tbody></table>
+<p>下面的对比图展示了普通 RNN 在长序列中容易遗忘早期信息，而 LSTM 加上了长期记忆通道和三道阀门把关键信息留了下来：</p>
+<p><img src="https://gitee.com/gyqjava/picture/raw/master/blog/20261215231548722.png" alt="img"></p>
+<p>图：上栏展示原始 RNN 的隐藏状态随时间步向右逐渐衰减，序列一长早期记忆就会丢失；下栏展示 LSTM 用贯穿全局的细胞状态加上遗忘门、输入门和输出门三道开关管住长期记忆的删、存、用。</p>
+<p>RNN 系列在自然语言处理和时间序列分析中发挥了重要作用，但在大规模语言模型上后来被 Transformer 架构取代了，这个我们后面的章节会讲。</p>
+<h2 id="10-3-编码器-解码器（Encoder-Decoder）：翻译器"><a href="#10-3-编码器-解码器（Encoder-Decoder）：翻译器" class="headerlink" title="10.3 编码器-解码器（Encoder-Decoder）：翻译器"></a>10.3 编码器-解码器（Encoder-Decoder）：翻译器</h2><p>把 RNN 的思路再延伸一下：如果我想把一段中文翻译成英文，输入序列和输出序列长度不一样怎么办？</p>
+<p>编码器-解码器架构就是解决方案：</p>
+<p>●编码器：把输入序列（比如”欢迎来杭州”）压缩成一个固定长度的”内部表示”</p>
+<p>●解码器：把这个内部表示展开成输出序列（比如”Welcome to Hangzhou”）</p>
+<p>这个架构后来成为了 Transformer 的基础，而 Transformer 又是 ChatGPT 等大语言模型的核心，后面的章节会详细讲。</p>
+<h1 id="十一、深度学习框架：工程师的工具箱"><a href="#十一、深度学习框架：工程师的工具箱" class="headerlink" title="十一、深度学习框架：工程师的工具箱"></a>十一、深度学习框架：工程师的工具箱</h1><h2 id="11-1-为什么需要框架"><a href="#11-1-为什么需要框架" class="headerlink" title="11.1 为什么需要框架"></a>11.1 为什么需要框架</h2><p>自己从零写一个神经网络的所有代码？理论上可以，但你要：</p>
+<p>●自己实现自动求导（反向传播的数学计算）</p>
+<p>●自己写 GPU 加速的代码</p>
+<p>●自己实现各种层（卷积、池化、全连接……）</p>
+<p>●自己处理分布式训练……</p>
+<p>太痛苦了。</p>
+<p>所以人们开发了深度学习框架：一套把上面这些脏活累活都封装好的工具库。你只需要像搭积木一样把层拼起来，框架帮你处理底层细节。</p>
+<h2 id="11-2-两个时代的框架格局"><a href="#11-2-两个时代的框架格局" class="headerlink" title="11.2 两个时代的框架格局"></a>11.2 两个时代的框架格局</h2><h3 id="深度学习时代（2012—2020）"><a href="#深度学习时代（2012—2020）" class="headerlink" title="深度学习时代（2012—2020）"></a>深度学习时代（2012—2020）</h3><p>这个时期的”三巨头”：</p>
+<table>
+<thead>
+<tr>
+<th>框架</th>
+<th>出品方</th>
+<th>特点</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>TensorFlow</td>
+<td>Google</td>
+<td>功能最全，部署工具链完整，早期是行业标准</td>
+</tr>
+<tr>
+<td>Keras</td>
+<td>最初由独立开发者 François Chollet 开发，后来并入 TensorFlow</td>
+<td>极简 API，适合初学者，后来成为 TensorFlow 的高层接口</td>
+</tr>
+<tr>
+<td>PyTorch</td>
+<td>Meta（Facebook）</td>
+<td>写法像原生 Python，调试方便，学术界最爱</td>
+</tr>
+</tbody></table>
+<p>TensorFlow 凭借 Google 的推动率先占领市场，而 PyTorch 因为更易用逐渐在学术圈反超。</p>
+<h3 id="大模型时代（2020-至今）"><a href="#大模型时代（2020-至今）" class="headerlink" title="大模型时代（2020 至今）"></a>大模型时代（2020 至今）</h3><p>模型规模从百万参数暴涨到千亿参数，框架生态也发生了很大变化：</p>
+<p>1Hugging Face 崛起：这家公司早期在 TensorFlow、PyTorch、JAX（Google 推出的机器学习框架）之上封装了一套统一的 API 叫 transformers（新版 v5 已以 PyTorch 为主），让使用和训练大模型变得极其简单。它还建立了模型库（Hub）和数据集库，成为了大模型领域事实上的枢纽。</p>
+<p>2分布式训练框架独立出来了：模型太大，单机跑不了，需要数千甚至上万张 GPU 一起训练。微软的 DeepSpeed 和英伟达的 Megatron-LM 成为这个领域的两大支柱。</p>
+<p>3推理优化框架兴起：训练完还要部署，部署时要又快又省。vLLM 和英伟达的 TensorRT 等框架专门解决这个问题。</p>
+<h2 id="11-3-未来趋势"><a href="#11-3-未来趋势" class="headerlink" title="11.3 未来趋势"></a>11.3 未来趋势</h2><p>●软硬件协同：专用芯片（GPU、TPU、NPU）和框架越来越深度绑定</p>
+<p>●端侧部署：让大模型在手机、智能眼镜等小设备上也能运行</p>
+<p>●易用性持续提升：未来可能不需要写代码就能训练和部署模型</p>
+<h1 id="问答自测"><a href="#问答自测" class="headerlink" title="问答自测"></a>问答自测</h1><h2 id="问：机器学习和传统编程有什么区别？"><a href="#问：机器学习和传统编程有什么区别？" class="headerlink" title="问：机器学习和传统编程有什么区别？"></a>问：机器学习和传统编程有什么区别？</h2><p>区别在规则从哪来。传统编程是人写好规则，机器按规则把输入算成输出；机器学习是让机器从数据里自己找出规则，最常见的监督学习就是人给数据和答案，比如给它一批房子的面积和成交价，它自己学出面积和价格之间的关系。人说不清、写不成规则的规律，只要有足够多、质量好的数据，机器学习往往也能学出来。</p>
+<h2 id="问：监督学习、无监督学习、半监督学习分别适合什么场景？"><a href="#问：监督学习、无监督学习、半监督学习分别适合什么场景？" class="headerlink" title="问：监督学习、无监督学习、半监督学习分别适合什么场景？"></a>问：监督学习、无监督学习、半监督学习分别适合什么场景？</h2><p>看数据有没有标签。监督学习的数据都带答案，适合分类、回归这类有充足标注数据的任务；无监督学习的数据没有答案，适合聚类这类从数据里找结构的任务，比如把用户自动分成几群；半监督学习只有少量数据带答案，适合标注很贵、没标注的数据很多的场景。半监督常见的做法是自训练：先用带标签的数据训练一个模型，让它给没标签的数据打上伪标签，再把这些数据加进来重新训练，如此循环。</p>
+<h2 id="问：梯度下降是怎么回事？学习率设大设小会怎样？"><a href="#问：梯度下降是怎么回事？学习率设大设小会怎样？" class="headerlink" title="问：梯度下降是怎么回事？学习率设大设小会怎样？"></a>问：梯度下降是怎么回事？学习率设大设小会怎样？</h2><p>梯度下降是沿着损失下降最快的方向，一步步调整参数，直到损失最小。就像蒙着眼下山，看不见路，但能感觉到脚下哪边最陡，就朝下坡最陡的方向迈一步。对应到训练里，”坡度”是损失函数对参数求出的梯度，”迈一步”是沿梯度的反方向调整参数。学习率是每一步迈多大：太大会在最低点附近来回跳，太小训练很慢，还容易困在局部最优里。实际训练多用 Adam 这类优化器自动调整步子。</p>
+<h2 id="问：神经网络比传统机器学习强在哪里？"><a href="#问：神经网络比传统机器学习强在哪里？" class="headerlink" title="问：神经网络比传统机器学习强在哪里？"></a>问：神经网络比传统机器学习强在哪里？</h2><p>强在能自动提取特征。传统机器学习要人先设计特征，比如识别猫，要人定义耳朵形状、胡须长度这些规则；神经网络直接拿原始数据训练，自己一层层学出这些特征，省掉了繁重的特征工程。代价是需要大量的数据。</p>
+<h2 id="问：激活函数为什么不能少？"><a href="#问：激活函数为什么不能少？" class="headerlink" title="问：激活函数为什么不能少？"></a>问：激活函数为什么不能少？</h2><p>因为没有激活函数，神经网络叠多少层都等价于一层线性变换，只能画直线。激活函数给每个神经元的输出加上非线性，网络才能拟合复杂的曲线。最常用的是 ReLU，负数变成 0、正数不变；多分类的输出层用 Softmax，把输出变成各个类别的概率。</p>
+<h2 id="问：反向传播在做什么？"><a href="#问：反向传播在做什么？" class="headerlink" title="问：反向传播在做什么？"></a>问：反向传播在做什么？</h2><p>反向传播从预测的误差出发，一层层往回算每个参数对误差贡献了多少，也就是每个参数的梯度，数学上用的是链式法则。梯度算出来以后，由优化器决定每个参数调多少。前向传播负责算出预测结果，反向传播负责算出梯度，再由优化器更新一次参数，这样就完成了一轮训练循环。</p>
+<h1 id="本章小结"><a href="#本章小结" class="headerlink" title="本章小结"></a>本章小结</h1><p>●机器学习是让机器从数据中自动学习规律的技术。按”有没有标签”分为三种经典方式：监督学习（全有）、无监督学习（没有）、半监督学习（少量有）</p>
+<p>●本章讲的参数模型（线性回归、神经网络）做监督学习，核心循环是：预测→算损失→求梯度→调参数→再预测。理解了”损失函数”和”梯度下降”，就理解了整个学习过程</p>
+<p>●神经网络通过模仿人脑的神经元连接方式，实现了自动特征提取，消除了传统机器学习中繁重的特征工程</p>
+<p>●深度学习指层数很多的神经网络。层数越深，能学到的特征越复杂，但也需要更多的数据和算力</p>
+<p>●CNN 是处理图像的王牌，RNN 是处理序列的专家，而 Transformer 在文本等任务上已经取代了 RNN，成为大模型的基础结构（这是下一章的内容）</p>
+<p>●深度学习框架（TensorFlow、PyTorch 等）把底层复杂的计算封装好了，让工程师可以专注于模型设计。大模型时代，Hugging Face 成为了新的生态中心</p>
+</article><div class="post-copyright"><div class="post-copyright__author"><span class="post-copyright-meta"><i class="fas fa-circle-user fa-fw"></i>文章作者: </span><span class="post-copyright-info"><a href="https://gongyeqi.top">宫野琦</a></span></div><div class="post-copyright__type"><span class="post-copyright-meta"><i class="fas fa-square-arrow-up-right fa-fw"></i>文章链接: </span><span class="post-copyright-info"><a href="https://gongyeqi.top/2026/12/15/01-%E6%9C%BA%E5%99%A8%E5%AD%A6%E4%B9%A0%E4%B8%8E%E6%B7%B1%E5%BA%A6%E5%AD%A6%E4%B9%A0/">https://gongyeqi.top/2026/12/15/01-机器学习与深度学习/</a></span></div><div class="post-copyright__notice"><span class="post-copyright-meta"><i class="fas fa-circle-exclamation fa-fw"></i>版权声明: </span><span class="post-copyright-info">本博客所有文章除特别声明外，均采用 <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/" target="_blank">CC BY-NC-SA 4.0</a> 许可协议。转载请注明来源 <a href="https://gongyeqi.top" target="_blank">宫野琦的小站</a>！</span></div></div><div class="tag_share"><div class="post-meta__tag-list"><a class="post-meta__tags" href="/tags/%E6%9C%BA%E5%99%A8%E5%AD%A6%E4%B9%A0/">机器学习</a><a class="post-meta__tags" href="/tags/%E6%B7%B1%E5%BA%A6%E5%AD%A6%E4%B9%A0/">深度学习</a></div><div class="post-share"><div class="social-share" data-image="https://gitee.com/gyqjava/picture/raw/master/blog/neko01.png" data-sites="facebook,x,wechat,weibo,qq"></div><link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/butterfly-extsrc@1.1.6/sharejs/dist/css/share.min.css" media="print" onload="this.media='all'"><script src="https://cdn.jsdelivr.net/npm/butterfly-extsrc@1.1.6/sharejs/dist/js/social-share.min.js" defer></script></div></div><div class="post-reward"><div class="reward-button"><i class="fas fa-qrcode"></i>赞助</div><div class="reward-main"><ul class="reward-all"><li class="reward-item"><a href="/img/wechat.jpg" target="_blank"><img class="post-qr-code-img" src="/img/wechat.jpg" alt="微信"/></a><div class="post-qr-code-desc">微信</div></li><li class="reward-item"><a href="/img/alipay.jpg" target="_blank"><img class="post-qr-code-img" src="/img/alipay.jpg" alt="支付宝"/></a><div class="post-qr-code-desc">支付宝</div></li></ul></div></div><nav class="pagination-post" id="pagination"><a class="pagination-related full-width" href="/2026/07/25/%E7%A7%91%E7%9B%AE%E4%B8%80%E8%80%83%E8%AF%95%E5%85%A8%E5%A5%97%E5%8F%A3%E8%AF%80%E9%80%9F%E8%AE%B0/" title="科目一考试全套口诀速记"><div class="cover" style="background: var(--default-bg-color)"></div><div class="info text-right"><div class="info-1"><div class="info-item-1">下一篇</div><div class="info-item-2">科目一考试全套口诀速记</div></div><div class="info-2"><div class="info-item-1">科目一考试全套口诀速记（2026） 根据2026年最新《道路交通安全违法行为记分管理办法》及科目一考试大纲整理。2026年核心变化：记分档位调整为 12&#x2F;9&#x2F;6&#x2F;3&#x2F;1 五档（取消2分档）；新增新能源汽车安全、智能辅助驾驶考点；题库扩容至约2200题。  一、车速限速题口诀1：城市30、50；公路40、70详细解释：区分道路有无中心线，是科目一车速题核心考点，无特殊路况默认此标准：  无中心线窄路：城市道路最高30km&#x2F;h，乡村公路最高40km&#x2F;h  有中心线宽路：城市道路最高50km&#x2F;h，乡村公路最高70km&#x2F;h   城市道路 vs 公路区分技巧：路两边有楼房和行人→城市道路；路两边是树木绿化→公路。    道路类型 无中心线 有中心线    城市道路 30km&#x2F;h 50km&#x2F;h   公路 40km&#x2F;h 70km&#x2F;h   口诀2：特殊路况一律30详细解释：所有视线受阻、路况复杂、操作受限场景，最高车速统一30km&#x2F;h：雨天、雾天、冰雪、泥泞路面；车辆...</div></div></div></a></nav><hr class="custom-hr"/><div id="post-comment"><div class="comment-head"><div class="comment-headline"><i class="fas fa-comments fa-fw"></i><span> 评论</span></div></div><div class="comment-wrap"><div><div id="twikoo-wrap"></div></div></div></div></div><div class="aside-content" id="aside-content"><div class="card-widget card-info text-center"><div class="avatar-img"><img src="https://gitee.com/gyqjava/picture/raw/master/blog/neko01.png" onerror="this.onerror=null;this.src='/img/friend_404.gif'" alt="avatar"/></div><div class="author-info-name">宫野琦</div><div class="author-info-description">摸得浮生半日闲</div><div class="site-data"><a href="/archives/"><div class="headline">文章</div><div class="length-num">8</div></a><a href="/tags/"><div class="headline">标签</div><div class="length-num">16</div></a><a href="/categories/"><div class="headline">分类</div><div class="length-num">5</div></a></div><a id="card-info-btn" target="_blank" rel="noopener" href="https://github.com/limou2001"><i class="fab fa-github"></i><span>Follow Me</span></a><div class="card-info-social-icons"><a class="social-icon" href="https://github.com/limou2001" target="_blank" title="Github"><i class="fab fa-github"></i></a><a class="social-icon" href="https://blog.csdn.net/weixin_47201411" target="_blank" title="CSDN"><i class="fa fa-book-open"></i></a><a class="social-icon" href="https://wpa.qq.com/msgrd?v=3&amp;uin=1900096426&amp;site=qq&amp;menu=yes" target="_blank" title="QQ"><i class="fab fa-qq"></i></a><a class="social-icon" href="mailto:1900096426@qq.com" target="_blank" title="Email"><i class="fas fa-envelope-open-text"></i></a></div></div><div class="card-widget card-announcement"><div class="item-headline"><i class="fas fa-bullhorn fa-shake"></i><span>公告</span></div><div class="announcement_content">This is my Blog</div></div><div class="sticky_layout"><div class="card-widget" id="card-toc"><div class="item-headline"><i class="fas fa-stream"></i><span>目录</span><span class="toc-percentage"></span></div><div class="toc-content is-expand"><ol class="toc"><li class="toc-item toc-level-1"><a class="toc-link" href="#%E4%B8%80%E3%80%81%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD%E7%AE%80%E5%8F%B2%EF%BC%9A%E4%BB%8E%E2%80%9D%E5%90%AC%E6%8C%87%E4%BB%A4%E2%80%9D%E5%88%B0%E2%80%9D%E8%87%AA%E5%B7%B1%E5%AD%A6%E2%80%9D"><span class="toc-text">一、人工智能简史：从”听指令”到”自己学”</span></a><ol class="toc-child"><li class="toc-item toc-level-2"><a class="toc-link" href="#1-1-AI-%E7%9A%84%E5%9B%9B%E4%B8%AA%E9%98%B6%E6%AE%B5"><span class="toc-text">1.1 AI 的四个阶段</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#1-2-%E4%B8%A4%E4%B8%AA%E2%80%9D%E9%97%A8%E6%B4%BE%E2%80%9D%E7%9A%84%E4%BA%89%E8%AE%BA"><span class="toc-text">1.2 两个”门派”的争论</span></a></li></ol></li><li class="toc-item toc-level-1"><a class="toc-link" href="#%E4%BA%8C%E3%80%81%E6%9C%BA%E5%99%A8%E5%AD%A6%E4%B9%A0%EF%BC%9A%E8%AE%A9%E6%9C%BA%E5%99%A8%E8%87%AA%E5%B7%B1%E6%89%BE%E8%A7%84%E5%BE%8B"><span class="toc-text">二、机器学习：让机器自己找规律</span></a><ol class="toc-child"><li class="toc-item toc-level-2"><a class="toc-link" href="#2-1-%E4%BB%80%E4%B9%88%E6%98%AF%E6%9C%BA%E5%99%A8%E5%AD%A6%E4%B9%A0"><span class="toc-text">2.1 什么是机器学习</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#2-2-%E4%B8%89%E5%A4%A7%E5%AD%A6%E4%B9%A0%E6%96%B9%E5%BC%8F"><span class="toc-text">2.2 三大学习方式</span></a><ol class="toc-child"><li class="toc-item toc-level-3"><a class="toc-link" href="#%E6%96%B9%E5%BC%8F%E4%B8%80%EF%BC%9A%E7%9B%91%E7%9D%A3%E5%AD%A6%E4%B9%A0%EF%BC%88Supervised-Learning%EF%BC%89"><span class="toc-text">方式一：监督学习（Supervised Learning）</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#%E6%96%B9%E5%BC%8F%E4%BA%8C%EF%BC%9A%E6%97%A0%E7%9B%91%E7%9D%A3%E5%AD%A6%E4%B9%A0%EF%BC%88Unsupervised-Learning%EF%BC%89"><span class="toc-text">方式二：无监督学习（Unsupervised Learning）</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#%E6%96%B9%E5%BC%8F%E4%B8%89%EF%BC%9A%E5%8D%8A%E7%9B%91%E7%9D%A3%E5%AD%A6%E4%B9%A0%EF%BC%88Semi-supervised-Learning%EF%BC%89"><span class="toc-text">方式三：半监督学习（Semi-supervised Learning）</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#%E4%B8%89%E7%A7%8D%E6%96%B9%E5%BC%8F%E5%AF%B9%E6%AF%94"><span class="toc-text">三种方式对比</span></a></li></ol></li></ol></li><li class="toc-item toc-level-1"><a class="toc-link" href="#%E4%B8%89%E3%80%81%E7%9B%91%E7%9D%A3%E5%AD%A6%E4%B9%A0%EF%BC%9A%E7%BB%99%E6%9C%BA%E5%99%A8%E4%B8%80%E6%9C%AC%E5%B8%A6%E7%AD%94%E6%A1%88%E7%9A%84%E4%B9%A0%E9%A2%98%E9%9B%86"><span class="toc-text">三、监督学习：给机器一本带答案的习题集</span></a><ol class="toc-child"><li class="toc-item toc-level-2"><a class="toc-link" href="#3-1-%E6%A0%B8%E5%BF%83%E6%80%9D%E8%B7%AF"><span class="toc-text">3.1 核心思路</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#3-2-%E4%B8%A4%E5%A4%A7%E4%BB%BB%E5%8A%A1%E7%B1%BB%E5%9E%8B"><span class="toc-text">3.2 两大任务类型</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#3-3-%E7%94%A8%E7%BA%BF%E6%80%A7%E5%9B%9E%E5%BD%92%E7%90%86%E8%A7%A3%E5%AD%A6%E4%B9%A0%E8%BF%87%E7%A8%8B"><span class="toc-text">3.3 用线性回归理解学习过程</span></a><ol class="toc-child"><li class="toc-item toc-level-4"><a class="toc-link" href="#%E7%AC%AC%E4%B8%80%E6%AD%A5%EF%BC%9A%E7%9E%8E%E7%8C%9C%E4%B8%80%E4%B8%AA%E8%B5%B7%E7%82%B9"><span class="toc-text">第一步：瞎猜一个起点</span></a></li><li class="toc-item toc-level-4"><a class="toc-link" href="#%E7%AC%AC%E4%BA%8C%E6%AD%A5%EF%BC%9A%E7%AE%97%E5%B7%AE%E8%B7%9D%EF%BC%88%E6%8D%9F%E5%A4%B1%E5%87%BD%E6%95%B0%EF%BC%89"><span class="toc-text">第二步：算差距（损失函数）</span></a></li><li class="toc-item toc-level-4"><a class="toc-link" href="#%E7%AC%AC%E4%B8%89%E6%AD%A5%EF%BC%9A%E8%B0%83%E6%95%B4%E6%96%B9%E5%90%91%EF%BC%88%E6%A2%AF%E5%BA%A6%E4%B8%8B%E9%99%8D%EF%BC%89"><span class="toc-text">第三步：调整方向（梯度下降）</span></a></li><li class="toc-item toc-level-4"><a class="toc-link" href="#%E7%AC%AC%E5%9B%9B%E6%AD%A5%EF%BC%9A%E6%8E%A7%E5%88%B6%E6%AD%A5%E4%BC%90%EF%BC%88%E5%AD%A6%E4%B9%A0%E7%8E%87%EF%BC%89"><span class="toc-text">第四步：控制步伐（学习率）</span></a></li></ol></li></ol></li><li class="toc-item toc-level-2"><a class="toc-link" href="#3-4-%E4%BB%8E%E4%B8%80%E4%B8%AA%E5%8F%98%E9%87%8F%E5%88%B0%E5%A4%9A%E4%B8%AA%E5%8F%98%E9%87%8F"><span class="toc-text">3.4 从一个变量到多个变量</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#3-5-%E5%B8%B8%E8%A7%81%E7%9A%84%E7%9B%91%E7%9D%A3%E5%AD%A6%E4%B9%A0%E7%AE%97%E6%B3%95"><span class="toc-text">3.5 常见的监督学习算法</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#3-6-%E7%9B%91%E7%9D%A3%E5%AD%A6%E4%B9%A0%E7%9A%84%E4%BC%98%E7%BC%BA%E7%82%B9"><span class="toc-text">3.6 监督学习的优缺点</span></a></li></ol></li><li class="toc-item toc-level-1"><a class="toc-link" href="#%E5%9B%9B%E3%80%81%E6%97%A0%E7%9B%91%E7%9D%A3%E5%AD%A6%E4%B9%A0%EF%BC%9A%E6%B2%A1%E6%9C%89%E7%AD%94%E6%A1%88%E4%B9%9F%E8%83%BD%E6%89%BE%E5%88%B0%E8%A7%84%E5%BE%8B"><span class="toc-text">四、无监督学习：没有答案也能找到规律</span></a><ol class="toc-child"><li class="toc-item toc-level-2"><a class="toc-link" href="#4-1-%E6%A0%B8%E5%BF%83%E6%80%9D%E8%B7%AF"><span class="toc-text">4.1 核心思路</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#4-2-%E4%B8%89%E5%A4%A7%E5%85%B8%E5%9E%8B%E4%BB%BB%E5%8A%A1"><span class="toc-text">4.2 三大典型任务</span></a><ol class="toc-child"><li class="toc-item toc-level-3"><a class="toc-link" href="#%E8%81%9A%E7%B1%BB%EF%BC%88Clustering%EF%BC%89%EF%BC%9A%E8%87%AA%E5%8A%A8%E5%88%86%E7%BB%84"><span class="toc-text">聚类（Clustering）：自动分组</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#%E9%99%8D%E7%BB%B4%EF%BC%88Dimensionality-Reduction%EF%BC%89%EF%BC%9A%E5%8C%96%E7%B9%81%E4%B8%BA%E7%AE%80"><span class="toc-text">降维（Dimensionality Reduction）：化繁为简</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#%E5%BC%82%E5%B8%B8%E6%A3%80%E6%B5%8B%EF%BC%88Anomaly-Detection%EF%BC%89%EF%BC%9A%E6%89%BE%E5%87%BA%E2%80%9D%E5%BC%82%E7%B1%BB%E2%80%9D"><span class="toc-text">异常检测（Anomaly Detection）：找出”异类”</span></a></li></ol></li><li class="toc-item toc-level-2"><a class="toc-link" href="#4-3-%E6%97%A0%E7%9B%91%E7%9D%A3%E5%AD%A6%E4%B9%A0%E7%9A%84%E4%BC%98%E7%BC%BA%E7%82%B9"><span class="toc-text">4.3 无监督学习的优缺点</span></a></li></ol></li><li class="toc-item toc-level-1"><a class="toc-link" href="#%E4%BA%94%E3%80%81%E5%8D%8A%E7%9B%91%E7%9D%A3%E5%AD%A6%E4%B9%A0%EF%BC%9A%E7%94%A8%E4%B8%80%E7%82%B9%E7%BA%BF%E7%B4%A2%E6%92%AC%E5%8A%A8%E5%A4%A7%E9%87%8F%E6%95%B0%E6%8D%AE"><span class="toc-text">五、半监督学习：用一点线索撬动大量数据</span></a><ol class="toc-child"><li class="toc-item toc-level-2"><a class="toc-link" href="#5-1-%E4%B8%BA%E4%BB%80%E4%B9%88%E9%9C%80%E8%A6%81%E5%AE%83"><span class="toc-text">5.1 为什么需要它</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#5-2-%E8%87%AA%E8%AE%AD%E7%BB%83%EF%BC%88Self-Training%EF%BC%89%EF%BC%9A%E5%AD%A6%E7%94%9F%E4%BB%A3%E8%AF%BE%E7%9A%84%E6%95%85%E4%BA%8B"><span class="toc-text">5.2 自训练（Self-Training）：学生代课的故事</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#5-3-%E5%8D%8A%E7%9B%91%E7%9D%A3%E5%AD%A6%E4%B9%A0%E7%9A%84%E7%8E%B0%E7%8A%B6"><span class="toc-text">5.3 半监督学习的现状</span></a></li></ol></li><li class="toc-item toc-level-1"><a class="toc-link" href="#%E5%85%AD%E3%80%81%E4%BB%8E%E6%9C%BA%E5%99%A8%E5%AD%A6%E4%B9%A0%E5%88%B0%E7%A5%9E%E7%BB%8F%E7%BD%91%E7%BB%9C%EF%BC%9A%E4%B8%BA%E4%BB%80%E4%B9%88%E8%A6%81%E2%80%9D%E6%9B%B4%E6%B7%B1%E4%B8%80%E5%B1%82%E2%80%9D"><span class="toc-text">六、从机器学习到神经网络：为什么要”更深一层”</span></a><ol class="toc-child"><li class="toc-item toc-level-2"><a class="toc-link" href="#6-1-%E6%9C%BA%E5%99%A8%E5%AD%A6%E4%B9%A0%E7%9A%84%E7%93%B6%E9%A2%88"><span class="toc-text">6.1 机器学习的瓶颈</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#6-2-%E7%A5%9E%E7%BB%8F%E7%BD%91%E7%BB%9C%E7%9A%84%E5%87%BA%E5%8F%91%E7%82%B9"><span class="toc-text">6.2 神经网络的出发点</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#6-3-%E4%BB%8E%E6%84%9F%E7%9F%A5%E6%9C%BA%E5%88%B0%E6%B7%B1%E5%BA%A6%E7%A5%9E%E7%BB%8F%E7%BD%91%E7%BB%9C"><span class="toc-text">6.3 从感知机到深度神经网络</span></a></li></ol></li><li class="toc-item toc-level-1"><a class="toc-link" href="#%E4%B8%83%E3%80%81%E7%A5%9E%E7%BB%8F%E7%BD%91%E7%BB%9C%E7%9A%84%E6%A0%B8%E5%BF%83%E4%BC%98%E5%8A%BF%EF%BC%9A%E5%91%8A%E5%88%AB%E6%89%8B%E5%8A%A8%E8%A7%84%E5%88%99"><span class="toc-text">七、神经网络的核心优势：告别手动规则</span></a></li><li class="toc-item toc-level-1"><a class="toc-link" href="#%E5%85%AB%E3%80%81%E7%A5%9E%E7%BB%8F%E5%85%83%E4%B8%8E%E6%BF%80%E6%B4%BB%E5%87%BD%E6%95%B0%EF%BC%9A%E7%BD%91%E7%BB%9C%E7%9A%84%E6%9C%80%E5%B0%8F%E9%9B%B6%E4%BB%B6"><span class="toc-text">八、神经元与激活函数：网络的最小零件</span></a><ol class="toc-child"><li class="toc-item toc-level-2"><a class="toc-link" href="#8-1-%E4%B8%80%E4%B8%AA%E7%A5%9E%E7%BB%8F%E5%85%83%E5%9C%A8%E5%81%9A%E4%BB%80%E4%B9%88"><span class="toc-text">8.1 一个神经元在做什么</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#8-2-%E4%B8%BA%E4%BB%80%E4%B9%88%E9%9C%80%E8%A6%81%E6%BF%80%E6%B4%BB%E5%87%BD%E6%95%B0"><span class="toc-text">8.2 为什么需要激活函数</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#8-3-%E5%B8%B8%E8%A7%81%E7%9A%84%E6%BF%80%E6%B4%BB%E5%87%BD%E6%95%B0"><span class="toc-text">8.3 常见的激活函数</span></a></li></ol></li><li class="toc-item toc-level-1"><a class="toc-link" href="#%E4%B9%9D%E3%80%81%E5%89%8D%E5%90%91%E4%BC%A0%E6%92%AD%E4%B8%8E%E5%8F%8D%E5%90%91%E4%BC%A0%E6%92%AD%EF%BC%9A%E7%BD%91%E7%BB%9C%E6%98%AF%E6%80%8E%E4%B9%88%E2%80%9D%E5%AD%A6%E4%B9%A0%E2%80%9D%E7%9A%84"><span class="toc-text">九、前向传播与反向传播：网络是怎么”学习”的</span></a><ol class="toc-child"><li class="toc-item toc-level-2"><a class="toc-link" href="#9-1-%E7%BD%91%E7%BB%9C%E7%9A%84%E5%9F%BA%E6%9C%AC%E7%BB%93%E6%9E%84"><span class="toc-text">9.1 网络的基本结构</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#9-2-%E5%89%8D%E5%90%91%E4%BC%A0%E6%92%AD%EF%BC%9A%E4%BB%8E%E8%BE%93%E5%85%A5%E5%88%B0%E8%BE%93%E5%87%BA"><span class="toc-text">9.2 前向传播：从输入到输出</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#9-3-%E5%8F%8D%E5%90%91%E4%BC%A0%E6%92%AD%EF%BC%9A%E4%BB%8E%E8%AF%AF%E5%B7%AE%E5%88%B0%E8%B0%83%E6%95%B4"><span class="toc-text">9.3 反向传播：从误差到调整</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#9-4-%E4%BC%98%E5%8C%96%E5%99%A8%EF%BC%9A%E6%9B%B4%E9%AB%98%E6%95%88%E7%9A%84%E5%8F%82%E6%95%B0%E8%B0%83%E6%95%B4%E7%AD%96%E7%95%A5"><span class="toc-text">9.4 优化器：更高效的参数调整策略</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#9-5-%E5%9B%9B%E5%A4%A7%E6%A0%B8%E5%BF%83%E6%A6%82%E5%BF%B5%E6%80%BB%E7%BB%93"><span class="toc-text">9.5 四大核心概念总结</span></a></li></ol></li><li class="toc-item toc-level-1"><a class="toc-link" href="#%E5%8D%81%E3%80%81%E7%BB%8F%E5%85%B8%E7%9A%84%E6%B7%B1%E5%BA%A6%E7%A5%9E%E7%BB%8F%E7%BD%91%E7%BB%9C%E6%9E%B6%E6%9E%84"><span class="toc-text">十、经典的深度神经网络架构</span></a><ol class="toc-child"><li class="toc-item toc-level-2"><a class="toc-link" href="#10-1-%E5%8D%B7%E7%A7%AF%E7%A5%9E%E7%BB%8F%E7%BD%91%E7%BB%9C%EF%BC%88CNN%EF%BC%89%EF%BC%9A%E7%9C%8B%E5%9B%BE%E7%9A%84%E4%B8%93%E5%AE%B6"><span class="toc-text">10.1 卷积神经网络（CNN）：看图的专家</span></a><ol class="toc-child"><li class="toc-item toc-level-3"><a class="toc-link" href="#%E5%8D%B7%E7%A7%AF%E5%B1%82%EF%BC%9A%E7%94%A8%E6%94%BE%E5%A4%A7%E9%95%9C%E6%89%AB%E6%8F%8F%E5%9B%BE%E7%89%87"><span class="toc-text">卷积层：用放大镜扫描图片</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#%E6%B1%A0%E5%8C%96%E5%B1%82%EF%BC%9A%E7%BB%99%E5%9B%BE%E7%89%87%E2%80%9D%E7%BC%A9%E5%B0%8F%E2%80%9D"><span class="toc-text">池化层：给图片”缩小”</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#CNN-%E7%9A%84%E7%BB%8F%E5%85%B8%E7%BB%93%E6%9E%84"><span class="toc-text">CNN 的经典结构</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#%E9%87%8C%E7%A8%8B%E7%A2%91%E6%A8%A1%E5%9E%8B"><span class="toc-text">里程碑模型</span></a></li></ol></li><li class="toc-item toc-level-2"><a class="toc-link" href="#10-2-%E5%BE%AA%E7%8E%AF%E7%A5%9E%E7%BB%8F%E7%BD%91%E7%BB%9C%EF%BC%88RNN%EF%BC%89%EF%BC%9A%E5%A4%84%E7%90%86%E5%BA%8F%E5%88%97%E7%9A%84%E4%B8%93%E5%AE%B6"><span class="toc-text">10.2 循环神经网络（RNN）：处理序列的专家</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#10-3-%E7%BC%96%E7%A0%81%E5%99%A8-%E8%A7%A3%E7%A0%81%E5%99%A8%EF%BC%88Encoder-Decoder%EF%BC%89%EF%BC%9A%E7%BF%BB%E8%AF%91%E5%99%A8"><span class="toc-text">10.3 编码器-解码器（Encoder-Decoder）：翻译器</span></a></li></ol></li><li class="toc-item toc-level-1"><a class="toc-link" href="#%E5%8D%81%E4%B8%80%E3%80%81%E6%B7%B1%E5%BA%A6%E5%AD%A6%E4%B9%A0%E6%A1%86%E6%9E%B6%EF%BC%9A%E5%B7%A5%E7%A8%8B%E5%B8%88%E7%9A%84%E5%B7%A5%E5%85%B7%E7%AE%B1"><span class="toc-text">十一、深度学习框架：工程师的工具箱</span></a><ol class="toc-child"><li class="toc-item toc-level-2"><a class="toc-link" href="#11-1-%E4%B8%BA%E4%BB%80%E4%B9%88%E9%9C%80%E8%A6%81%E6%A1%86%E6%9E%B6"><span class="toc-text">11.1 为什么需要框架</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#11-2-%E4%B8%A4%E4%B8%AA%E6%97%B6%E4%BB%A3%E7%9A%84%E6%A1%86%E6%9E%B6%E6%A0%BC%E5%B1%80"><span class="toc-text">11.2 两个时代的框架格局</span></a><ol class="toc-child"><li class="toc-item toc-level-3"><a class="toc-link" href="#%E6%B7%B1%E5%BA%A6%E5%AD%A6%E4%B9%A0%E6%97%B6%E4%BB%A3%EF%BC%882012%E2%80%942020%EF%BC%89"><span class="toc-text">深度学习时代（2012—2020）</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#%E5%A4%A7%E6%A8%A1%E5%9E%8B%E6%97%B6%E4%BB%A3%EF%BC%882020-%E8%87%B3%E4%BB%8A%EF%BC%89"><span class="toc-text">大模型时代（2020 至今）</span></a></li></ol></li><li class="toc-item toc-level-2"><a class="toc-link" href="#11-3-%E6%9C%AA%E6%9D%A5%E8%B6%8B%E5%8A%BF"><span class="toc-text">11.3 未来趋势</span></a></li></ol></li><li class="toc-item toc-level-1"><a class="toc-link" href="#%E9%97%AE%E7%AD%94%E8%87%AA%E6%B5%8B"><span class="toc-text">问答自测</span></a><ol class="toc-child"><li class="toc-item toc-level-2"><a class="toc-link" href="#%E9%97%AE%EF%BC%9A%E6%9C%BA%E5%99%A8%E5%AD%A6%E4%B9%A0%E5%92%8C%E4%BC%A0%E7%BB%9F%E7%BC%96%E7%A8%8B%E6%9C%89%E4%BB%80%E4%B9%88%E5%8C%BA%E5%88%AB%EF%BC%9F"><span class="toc-text">问：机器学习和传统编程有什么区别？</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E9%97%AE%EF%BC%9A%E7%9B%91%E7%9D%A3%E5%AD%A6%E4%B9%A0%E3%80%81%E6%97%A0%E7%9B%91%E7%9D%A3%E5%AD%A6%E4%B9%A0%E3%80%81%E5%8D%8A%E7%9B%91%E7%9D%A3%E5%AD%A6%E4%B9%A0%E5%88%86%E5%88%AB%E9%80%82%E5%90%88%E4%BB%80%E4%B9%88%E5%9C%BA%E6%99%AF%EF%BC%9F"><span class="toc-text">问：监督学习、无监督学习、半监督学习分别适合什么场景？</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E9%97%AE%EF%BC%9A%E6%A2%AF%E5%BA%A6%E4%B8%8B%E9%99%8D%E6%98%AF%E6%80%8E%E4%B9%88%E5%9B%9E%E4%BA%8B%EF%BC%9F%E5%AD%A6%E4%B9%A0%E7%8E%87%E8%AE%BE%E5%A4%A7%E8%AE%BE%E5%B0%8F%E4%BC%9A%E6%80%8E%E6%A0%B7%EF%BC%9F"><span class="toc-text">问：梯度下降是怎么回事？学习率设大设小会怎样？</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E9%97%AE%EF%BC%9A%E7%A5%9E%E7%BB%8F%E7%BD%91%E7%BB%9C%E6%AF%94%E4%BC%A0%E7%BB%9F%E6%9C%BA%E5%99%A8%E5%AD%A6%E4%B9%A0%E5%BC%BA%E5%9C%A8%E5%93%AA%E9%87%8C%EF%BC%9F"><span class="toc-text">问：神经网络比传统机器学习强在哪里？</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E9%97%AE%EF%BC%9A%E6%BF%80%E6%B4%BB%E5%87%BD%E6%95%B0%E4%B8%BA%E4%BB%80%E4%B9%88%E4%B8%8D%E8%83%BD%E5%B0%91%EF%BC%9F"><span class="toc-text">问：激活函数为什么不能少？</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E9%97%AE%EF%BC%9A%E5%8F%8D%E5%90%91%E4%BC%A0%E6%92%AD%E5%9C%A8%E5%81%9A%E4%BB%80%E4%B9%88%EF%BC%9F"><span class="toc-text">问：反向传播在做什么？</span></a></li></ol></li><li class="toc-item toc-level-1"><a class="toc-link" href="#%E6%9C%AC%E7%AB%A0%E5%B0%8F%E7%BB%93"><span class="toc-text">本章小结</span></a></li></ol></div></div><div class="card-widget card-recent-post"><div class="item-headline"><i class="fas fa-history"></i><span>最新文章</span></div><div class="aside-list"><div class="aside-list-item no-cover"><div class="content"><a class="title" href="/2026/12/15/01-%E6%9C%BA%E5%99%A8%E5%AD%A6%E4%B9%A0%E4%B8%8E%E6%B7%B1%E5%BA%A6%E5%AD%A6%E4%B9%A0/" title="01-机器学习与深度学习：机器是怎么从数据里学会规律的">01-机器学习与深度学习：机器是怎么从数据里学会规律的</a><time datetime="2026-12-15T09:13:00.000Z" title="发表于 2026-12-15 17:13:00">2026-12-15</time></div></div><div class="aside-list-item no-cover"><div class="content"><a class="title" href="/2026/07/25/%E7%A7%91%E7%9B%AE%E4%B8%80%E8%80%83%E8%AF%95%E5%85%A8%E5%A5%97%E5%8F%A3%E8%AF%80%E9%80%9F%E8%AE%B0/" title="科目一考试全套口诀速记">科目一考试全套口诀速记</a><time datetime="2026-07-25T03:20:29.000Z" title="发表于 2026-07-25 11:20:29">2026-07-25</time></div></div><div class="aside-list-item"><a class="thumbnail" href="/2026/07/17/%E5%A4%A7%E6%A8%A1%E5%9E%8B%E9%95%BF%E4%BB%80%E4%B9%88%E6%A0%B7/" title="大模型长什么样"><img src="https://gitee.com/gyqjava/picture/raw/master/blog/5.png" onerror="this.onerror=null;this.src='/img/404.jpg'" alt="大模型长什么样"/></a><div class="content"><a class="title" href="/2026/07/17/%E5%A4%A7%E6%A8%A1%E5%9E%8B%E9%95%BF%E4%BB%80%E4%B9%88%E6%A0%B7/" title="大模型长什么样">大模型长什么样</a><time datetime="2026-07-17T03:37:00.000Z" title="发表于 2026-07-17 11:37:00">2026-07-17</time></div></div><div class="aside-list-item"><a class="thumbnail" href="/2026/07/10/%E5%AE%9A%E5%88%B6%E5%A4%A7%E6%A8%A1%E5%9E%8B%E7%9A%84%E4%B8%89%E7%A7%8D%E6%96%B9%E5%BC%8F%E2%80%94%E2%80%94Prompt%E3%80%81RAG%E3%80%81Fine-tuning%20%E6%80%8E%E4%B9%88%E9%80%89/" title="定制大模型的三种方式——Prompt、RAG、Fine-tuning 怎么选"><img src="https://gitee.com/gyqjava/picture/raw/master/blog/4.png" onerror="this.onerror=null;this.src='/img/404.jpg'" alt="定制大模型的三种方式——Prompt、RAG、Fine-tuning 怎么选"/></a><div class="content"><a class="title" href="/2026/07/10/%E5%AE%9A%E5%88%B6%E5%A4%A7%E6%A8%A1%E5%9E%8B%E7%9A%84%E4%B8%89%E7%A7%8D%E6%96%B9%E5%BC%8F%E2%80%94%E2%80%94Prompt%E3%80%81RAG%E3%80%81Fine-tuning%20%E6%80%8E%E4%B9%88%E9%80%89/" title="定制大模型的三种方式——Prompt、RAG、Fine-tuning 怎么选">定制大模型的三种方式——Prompt、RAG、Fine-tuning 怎么选</a><time datetime="2026-07-10T02:24:00.000Z" title="发表于 2026-07-10 10:24:00">2026-07-10</time></div></div><div class="aside-list-item"><a class="thumbnail" href="/2026/07/09/Embedding%20%E4%B8%8E%E5%90%91%E9%87%8F/" title="Embedding 与向量"><img src="https://gitee.com/gyqjava/picture/raw/master/blog/3.png" onerror="this.onerror=null;this.src='/img/404.jpg'" alt="Embedding 与向量"/></a><div class="content"><a class="title" href="/2026/07/09/Embedding%20%E4%B8%8E%E5%90%91%E9%87%8F/" title="Embedding 与向量">Embedding 与向量</a><time datetime="2026-07-09T06:03:00.000Z" title="发表于 2026-07-09 14:03:00">2026-07-09</time></div></div></div></div></div></div></main><footer id="footer"><div class="footer-other"><div class="footer-copyright"><span class="copyright">&copy;&nbsp;2026 By 宫野琦</span></div><div class="footer_custom_text"><span class="footer-icp"><i class="fa-solid fa-shield-halved"></i> <a href="https://beian.miit.gov.cn/" target="_blank" rel="nofollow noopener">陕ICP备2025060542号</a></span></div></div></footer></div><div id="rightside"><div id="rightside-config-hide"><button id="readmode" type="button" title="阅读模式"><i class="fas fa-book-open"></i></button><button id="darkmode" type="button" title="日间和夜间模式切换"><i class="fas fa-adjust"></i></button><button id="hide-aside-btn" type="button" title="单栏和双栏切换"><i class="fas fa-arrows-alt-h"></i></button></div><div id="rightside-config-show"><button id="rightside-config" type="button" title="设置"><i class="fas fa-cog fa-spin"></i></button><button class="close" id="mobile-toc-button" type="button" title="目录"><i class="fas fa-list-ul"></i></button><a id="to_comment" href="#post-comment" title="前往评论"><i class="fas fa-comments"></i></a><button id="go-up" type="button" title="回到顶部"><span class="scroll-percent"></span><i class="fas fa-arrow-up"></i></button></div></div><div><script src="/js/utils.js?v=5.5.5"></script><script src="/js/main.js?v=5.5.5"></script><script src="https://cdn.jsdelivr.net/npm/@fancyapps/ui@6.1.14/dist/fancybox/fancybox.umd.min.js"></script><div class="js-pjax"><script>(() => {
   const isShuoshuo = GLOBAL_CONFIG_SITE.pageType === 'shuoshuo'
   const option = null
 
