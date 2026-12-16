@@ -1,1 +1,1 @@
-var posts=["2026/12/15/01-机器学习与深度学习/"];function toRandomPost(){pjax.loadUrl('/'+posts[Math.floor(Math.random() * posts.length)]);};
+var posts=["2026/12/15/01-机器学习与深度学习/","2026/12/16/02-Transformer/"];function toRandomPost(){pjax.loadUrl('/'+posts[Math.floor(Math.random() * posts.length)]);};
