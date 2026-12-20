@@ -1,1 +1,1 @@
-var posts=["2026/12/16/02-Transformer/","2026/12/15/01-机器学习与深度学习/","2026/12/17/03-大模型核心原理：从预训练到推理的完整链路/","2026/12/18/04-提示词工程：把需求写成模型稳定执行的指令/"];function toRandomPost(){pjax.loadUrl('/'+posts[Math.floor(Math.random() * posts.length)]);};
+var posts=["2026/12/15/01-机器学习与深度学习/","2026/12/16/02-Transformer/","2026/12/17/03-大模型核心原理：从预训练到推理的完整链路/","2026/12/18/04-提示词工程：把需求写成模型稳定执行的指令/","2026/12/20/05-RAG 原理与全流程：让大模型带着资料上考场/"];function toRandomPost(){pjax.loadUrl('/'+posts[Math.floor(Math.random() * posts.length)]);};
