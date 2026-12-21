@@ -97,6 +97,33 @@ document.addEventListener('DOMContentLoaded', function () {
 })
 
 /* ====== 4. 时钟和每日一言 Pjax 兼容 ====== */
+// 缓存访客城市：IP 定位结果在同一会话内不变，避免 Pjax 切换时重复请求 IP 接口
+var cachedVisitorCity = null;
+
+// 根据访客 IP 获取城市（与插件 clock.js 内部 IP 定位逻辑保持一致）
+function fetchVisitorCity(cb) {
+  if (cachedVisitorCity !== null) {
+    cb(cachedVisitorCity);
+    return;
+  }
+  fetch('https://api.vore.top/api/IPdata?ip=')
+    .then(function (res) { return res.json(); })
+    .then(function (ipData) {
+      var info = ipData && ipData.ipdata ? ipData.ipdata : {};
+      var city = info.info3 || info.info2 || '';
+      // 归一化：去掉末尾的「市」字，显示更简洁
+      if (city && city.length > 1 && city.slice(-1) === '市') {
+        city = city.slice(0, -1);
+      }
+      cachedVisitorCity = city;
+      cb(city);
+    })
+    .catch(function () {
+      cachedVisitorCity = '';
+      cb('');
+    });
+}
+
 document.addEventListener('pjax:send', function() {
   var clock = document.getElementById('hexo_electric_clock');
   if (clock) {
@@ -108,7 +135,9 @@ document.addEventListener('pjax:complete', function() {
   setTimeout(function() {
     if (document.getElementById('hexo_electric_clock')) {
       if (typeof getIpAndWeather === 'function') {
-        getIpAndWeather('杭州');
+        fetchVisitorCity(function (city) {
+          getIpAndWeather(city);
+        });
       }
     }
 
