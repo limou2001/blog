@@ -126,3 +126,58 @@ document.addEventListener('pjax:complete', function() {
     }
   }, 500);
 });
+
+/* ====== 5. 电子时钟必应美图背景（与每日一言保持一致） ====== */
+(function () {
+  // 缓存当日必应美图 URL，避免 Pjax 切换页面时重复请求
+  var cachedBingUrl = null;
+
+  function setClockBackground(url) {
+    var bg = document.querySelector('.card-clock .card-background');
+    if (bg) {
+      bg.style.backgroundImage = 'url("' + url + '")';
+    }
+  }
+
+  function fetchBingImage(cb) {
+    if (cachedBingUrl) {
+      cb(cachedBingUrl);
+      return;
+    }
+    fetch('https://api.xygeng.cn/bing/')
+      .then(function (res) { return res.json(); })
+      .then(function (data) {
+        var imgUrl = data.url || (data.data && data.data.url);
+        if (imgUrl) {
+          if (imgUrl.indexOf('http') !== 0) {
+            imgUrl = 'https://cn.bing.com' + imgUrl;
+          }
+          cachedBingUrl = imgUrl;
+          cb(imgUrl);
+        }
+      })
+      .catch(function () {
+        // 加载失败：保留 CSS 中设置的默认渐变背景
+      });
+  }
+
+  function applyClockBackground() {
+    // 优先复用「每日一言」已加载的必应美图，确保两张卡片背景完全一致
+    var dailyCard = document.querySelector('.daily-card');
+    if (dailyCard && dailyCard.style.backgroundImage) {
+      var matched = dailyCard.style.backgroundImage.match(/url\(["']?([^"')]+)["']?\)/);
+      if (matched && matched[1]) {
+        cachedBingUrl = matched[1];
+        setClockBackground(matched[1]);
+        return;
+      }
+    }
+    fetchBingImage(setClockBackground);
+  }
+
+  document.addEventListener('DOMContentLoaded', applyClockBackground);
+  document.addEventListener('pjax:complete', function () {
+    // 与时钟重初始化同节奏，等待 Pjax 重建 DOM 后再设置背景
+    setTimeout(applyClockBackground, 500);
+  });
+})();

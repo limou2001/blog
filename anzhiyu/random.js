@@ -1,1 +1,1 @@
-var posts=["2026/12/15/01-机器学习与深度学习/","2026/12/16/02-Transformer/","2026/12/17/03-大模型核心原理/","2026/12/18/04-提示词工程/","2026/12/20/05-RAG 原理与全流程/","2026/12/21/06-RAG 进阶与工程化/"];function toRandomPost(){pjax.loadUrl('/'+posts[Math.floor(Math.random() * posts.length)]);};
+var posts=["2026/12/16/02-Transformer/","2026/12/15/01-机器学习与深度学习/","2026/12/17/03-大模型核心原理/","2026/12/18/04-提示词工程/","2026/12/21/06-RAG 进阶与工程化/","2026/12/20/05-RAG 原理与全流程/"];function toRandomPost(){pjax.loadUrl('/'+posts[Math.floor(Math.random() * posts.length)]);};
